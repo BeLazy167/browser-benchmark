@@ -18,8 +18,8 @@ Tools that passed all seven tasks in 20 of 20 checked runs:
 | Selenium library 4.55.0 | 2.43 | 3.33 | 488 | 6,241 |
 | Firefox 162 through agent-browser | 2.77 | 4.72 | 677 | 8,163 |
 | dev-browser 1.0.0 | 4.09 | 4.64 | 351 | 8,528 |
-| e2e 0.26.1, exact locators, no model | 5.03 | 5.49 | 122, with no page open | 5,994 |
 | Chrome DevTools MCP 1.17.0 | 5.00 | 5.96 | 415 | 11,729 |
+| e2e 0.26.1, exact locators, no model | 5.03 | 5.49 | 122, no page open | 5,994 |
 | Playwright MCP 0.0.88 | 8.54 | 9.36 | 564 | 20,032 |
 | Chrome DevTools CLI 1.17.0 | 9.78 | 10.37 | 417 | 14,050 |
 | Browser Use CLI 1.0.12 | 11.37 | 22.56 | 497 | 7,006 |
@@ -52,17 +52,17 @@ On December 18, Claude Sonnet 5.5 did the same seven tasks with each of the twel
 | agent-browser | 5/5 | 24 | 14 | 120,496 | 0.081 |
 | Firefox, through agent-browser | 5/5 | 24 | 15 | 123,072 | 0.084 |
 | browse (Stagehand CLI) | 5/5 | 34 | 16 | 138,245 | 0.093 |
+| dev-browser | 1/5 | 21 | 9 | 151,879 | 0.108 |
 | agent-browser, batched commands | 5/5 | 31 | 18 | 162,738 | 0.097 |
-| dev-browser | 0/5 | 25 | 11 | 191,514 | 0.175 |
-| Chrome DevTools CLI | 3/5 | 40 | 16 | 209,690 | 0.146 |
 | Playwright MCP, lean replies | 5/5 | 34 | 29 | 223,409 | 0.088 |
+| Chrome DevTools CLI | 5/5 | 46 | 17 | 228,137 | 0.150 |
 | Playwright MCP | 5/5 | 36 | 29 | 301,526 | 0.099 |
 | Chrome DevTools MCP | 5/5 | 25 | 31 | 303,159 | 0.096 |
 
-- The MCP servers took about twice the model calls of the command-line tools, because a shell call can chain several commands. The model read about 300,000 input tokens per run with them against 120,496 with agent-browser. Prompt caching kept the price close.
-- dev-browser sent an order with an empty size in 5 of 5 runs, and the model reported success each time.
-- e2e's own agent on Sonnet 5.5 passed 5 of 5 runs in 30 seconds. Its decision executor on TypeSafe Jev passed 0 of 5: it could not do the wait task or the dialog task.
-- Jev as a judge of the tool's printed output agreed with 335 of 355 passed tasks and said yes to all five failed ones. The failures show only in the site's record.
+- The MCP servers took about twice the model calls of the command-line tools, because a shell call can chain several commands. The model read 223,409 to 303,159 input tokens per run with them against 120,496 with agent-browser. Prompt caching kept the price close.
+- Eleven tools passed all seven tasks in 5 of 5 runs. dev-browser sent an order with an empty size in 4 of 5 runs, and the model reported success each time.
+- e2e's own agent on Sonnet 5.5 passed 5 of 5 runs in 30 seconds. Its decision executor on TypeSafe Jev passed 0 of 5. It could not do the wait task or the dialog task.
+- Jev as a judge of the tool's printed output said yes to 337 of 356 passed tasks, and yes to all four failed ones. The failures show only in the site's record.
 
 The [model-run report](docs/MODEL-RUNS-2026-12-18.md) has the full tables, the e2e modes, the Jev verdicts and the limits. One model, five runs per tool, one small site.
 
@@ -90,7 +90,7 @@ flowchart TD
 
 ## Share the findings
 
-Share [the repository](https://github.com/BeLazy167/browser-benchmark), the [December result image](docs/assets/results-2026-12-17.png), or the [December report](docs/REPORT-2026-12-17.md). Keep the limits with the numbers. Suggested text:
+Share [the repository](https://github.com/BeLazy167/browser-benchmark), the [December result image](docs/assets/results-2026-12-18.png), or the [December report](docs/REPORT-2026-12-17.md). Keep the limits with the numbers. Suggested text:
 
 > We ran 25 browser-tool configurations for coding agents through the same seven tasks on a local test site, with pass or fail decided by the site's own request record. Twelve passed everything in 20 of 20 runs. Among them one flow took from 2.2 s to 22.9 s, mostly because of each tool's fixed wait after a click. Lightpanda, Obscura and Crane used 48 to 71 MiB against 281 to 715 MiB for the rest, and each failed one or two tasks. One site, one workstation, scripted steps only. https://github.com/BeLazy167/browser-benchmark
 

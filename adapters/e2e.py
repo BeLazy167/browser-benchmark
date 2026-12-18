@@ -18,9 +18,6 @@ class ChromeSession:
         self.resources = ExitStack()
 
     def start(self):
-        project = Path(__file__).resolve().parents[1] / "e2e"
-        if not (project / "node_modules/.bin/e2e").exists():
-            raise FileNotFoundError("e2e is not installed; run: npm ci --prefix e2e")
         self.url = self.resources.enter_context(browser(Path.cwd()))
 
     def endpoint(self):
@@ -64,6 +61,8 @@ def main():
     args = parser.parse_args()
     out = args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
+    if args.verb == "start" and not (Path(__file__).resolve().parents[1] / "e2e/node_modules/.bin/e2e").exists():
+        sys.exit("e2e is not installed; run: npm ci --prefix e2e")  # before Chrome starts, so the runner records "did not start"
     if args.verb in ("start", "stop", "__serve__"):
         sys.argv[1:] = [args.verb, args.variant, "--out", str(out)]
         if args.verb == "stop" and not Path(common.sock_path("e2e", args.variant)).exists():

@@ -834,6 +834,120 @@
    "harness": "2.1.352 (Claude Code)"
   },
   {
+   "id": "dev-browser",
+   "label": "dev-browser",
+   "version": "1.0.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 23.5,
+     "tool_calls": 8,
+     "tool_output_bytes": 31808,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.1065,
+     "input_tokens": 151879,
+     "cached_input_tokens": 132611,
+     "output_tokens": 1967,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    },
+    {
+     "seconds": 20.7,
+     "tool_calls": 8,
+     "tool_output_bytes": 32033,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.1079,
+     "input_tokens": 150701,
+     "cached_input_tokens": 131551,
+     "output_tokens": 2166,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    },
+    {
+     "seconds": 21.1,
+     "tool_calls": 7,
+     "tool_output_bytes": 32065,
+     "other_http": false,
+     "turns": 8,
+     "cost_usd": 0.1075,
+     "input_tokens": 134524,
+     "cached_input_tokens": 115120,
+     "output_tokens": 2193,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    },
+    {
+     "seconds": 20.8,
+     "tool_calls": 8,
+     "tool_output_bytes": 32564,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.1097,
+     "input_tokens": 153738,
+     "cached_input_tokens": 134136,
+     "output_tokens": 2136,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 28.3,
+     "tool_calls": 9,
+     "tool_output_bytes": 31945,
+     "other_http": false,
+     "turns": 10,
+     "cost_usd": 0.171,
+     "input_tokens": 170876,
+     "cached_input_tokens": 135973,
+     "output_tokens": 2135,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
    "id": "agent-browser-chrome-batch",
    "label": "agent-browser, batched commands",
    "version": "0.45.0",
@@ -1087,234 +1201,6 @@
    "harness": "e2e"
   },
   {
-   "id": "dev-browser",
-   "label": "dev-browser",
-   "version": "1.0.0",
-   "model": "claude-sonnet-5-5",
-   "runs": [
-    {
-     "seconds": 30.8,
-     "tool_calls": 10,
-     "tool_output_bytes": 32540,
-     "other_http": false,
-     "turns": 11,
-     "cost_usd": 0.1788,
-     "input_tokens": 191514,
-     "cached_input_tokens": 155745,
-     "output_tokens": 2370,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": false,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 6
-    },
-    {
-     "seconds": 24.7,
-     "tool_calls": 11,
-     "tool_output_bytes": 32391,
-     "other_http": false,
-     "turns": 12,
-     "cost_usd": 0.1843,
-     "input_tokens": 209319,
-     "cached_input_tokens": 172381,
-     "output_tokens": 2282,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": false,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 6
-    },
-    {
-     "seconds": 23.9,
-     "tool_calls": 8,
-     "tool_output_bytes": 32017,
-     "other_http": false,
-     "turns": 9,
-     "cost_usd": 0.1091,
-     "input_tokens": 151939,
-     "cached_input_tokens": 132509,
-     "output_tokens": 2167,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": false,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 6
-    },
-    {
-     "seconds": 26.1,
-     "tool_calls": 11,
-     "tool_output_bytes": 32431,
-     "other_http": false,
-     "turns": 12,
-     "cost_usd": 0.1755,
-     "input_tokens": 210166,
-     "cached_input_tokens": 175889,
-     "output_tokens": 2435,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": false,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 6
-    },
-    {
-     "seconds": 25.4,
-     "tool_calls": 9,
-     "tool_output_bytes": 32062,
-     "other_http": false,
-     "turns": 10,
-     "cost_usd": 0.1722,
-     "input_tokens": 171062,
-     "cached_input_tokens": 136016,
-     "output_tokens": 2191,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": false,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 6
-    }
-   ],
-   "harness": "2.1.352 (Claude Code)"
-  },
-  {
-   "id": "devtools-cli",
-   "label": "Chrome DevTools CLI",
-   "version": "1.17.0",
-   "model": "claude-sonnet-5-5",
-   "runs": [
-    {
-     "seconds": 40.3,
-     "tool_calls": 15,
-     "tool_output_bytes": 17940,
-     "other_http": false,
-     "turns": 16,
-     "cost_usd": 0.1239,
-     "input_tokens": 162659,
-     "cached_input_tokens": 140555,
-     "output_tokens": 2499,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 7
-    },
-    {
-     "seconds": 42.7,
-     "tool_calls": 14,
-     "tool_output_bytes": 35700,
-     "other_http": false,
-     "turns": 15,
-     "cost_usd": 0.1462,
-     "input_tokens": 209690,
-     "cached_input_tokens": 183077,
-     "output_tokens": 2493,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 7
-    },
-    {
-     "seconds": 44.9,
-     "tool_calls": 15,
-     "tool_output_bytes": 37153,
-     "other_http": false,
-     "turns": 16,
-     "cost_usd": 0.1555,
-     "input_tokens": 228797,
-     "cached_input_tokens": 201257,
-     "output_tokens": 2871,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": false,
-      "embed": true
-     },
-     "passed": 6
-    },
-    {
-     "seconds": 38.3,
-     "tool_calls": 14,
-     "tool_output_bytes": 15453,
-     "other_http": false,
-     "turns": 15,
-     "cost_usd": 0.1104,
-     "input_tokens": 150958,
-     "cached_input_tokens": 132891,
-     "output_tokens": 2839,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": false,
-      "embed": true
-     },
-     "passed": 6
-    },
-    {
-     "seconds": 38.9,
-     "tool_calls": 16,
-     "tool_output_bytes": 35737,
-     "other_http": false,
-     "turns": 17,
-     "cost_usd": 0.1499,
-     "input_tokens": 238780,
-     "cached_input_tokens": 212114,
-     "output_tokens": 2561,
-     "tasks": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "passed": 7
-    }
-   ],
-   "harness": "2.1.352 (Claude Code)"
-  },
-  {
    "id": "mcp-playwright-lean",
    "label": "Playwright MCP, lean replies",
    "version": "0.0.88",
@@ -1414,6 +1300,120 @@
      "input_tokens": 223409,
      "cached_input_tokens": 211598,
      "output_tokens": 2313,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "devtools-cli",
+   "label": "Chrome DevTools CLI",
+   "version": "1.17.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 50.5,
+     "tool_calls": 18,
+     "tool_output_bytes": 18363,
+     "other_http": false,
+     "turns": 19,
+     "cost_usd": 0.1286,
+     "input_tokens": 197053,
+     "cached_input_tokens": 176362,
+     "output_tokens": 3172,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 52.0,
+     "tool_calls": 21,
+     "tool_output_bytes": 37739,
+     "other_http": false,
+     "turns": 22,
+     "cost_usd": 0.1703,
+     "input_tokens": 313398,
+     "cached_input_tokens": 285224,
+     "output_tokens": 3260,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 46.1,
+     "tool_calls": 16,
+     "tool_output_bytes": 36403,
+     "other_http": false,
+     "turns": 17,
+     "cost_usd": 0.1531,
+     "input_tokens": 240662,
+     "cached_input_tokens": 213659,
+     "output_tokens": 2730,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 41.8,
+     "tool_calls": 15,
+     "tool_output_bytes": 36851,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.1497,
+     "input_tokens": 228137,
+     "cached_input_tokens": 200858,
+     "output_tokens": 2400,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 41.5,
+     "tool_calls": 14,
+     "tool_output_bytes": 36952,
+     "other_http": false,
+     "turns": 15,
+     "cost_usd": 0.147,
+     "input_tokens": 214082,
+     "cached_input_tokens": 187042,
+     "output_tokens": 2366,
      "tasks": {
       "read": true,
       "navigate": true,
@@ -1685,18 +1685,18 @@
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.12,
-      "navigate": 0.13,
-      "form": 0.02,
-      "wait": 0.48,
-      "dialog": 0.93,
+      "read": 0.21,
+      "navigate": 0.23,
+      "form": 0.03,
+      "wait": 0.38,
+      "dialog": 0.95,
       "embed": 0.04,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.8,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -1716,25 +1716,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.99,
-      "form": 0.97,
-      "wait": 0.79,
-      "dialog": 0.98,
+      "form": 0.98,
+      "wait": 0.78,
+      "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.07,
-      "navigate": 0.12,
-      "form": 0.02,
-      "wait": 0.85,
-      "dialog": 0.85,
+      "read": 0.04,
+      "navigate": 0.05,
+      "form": 0.01,
+      "wait": 0.75,
+      "dialog": 0.71,
       "embed": 0.03,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.73,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -1757,7 +1757,7 @@
       "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
-      "embed": 1.0,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
@@ -1765,14 +1765,14 @@
       "navigate": 0.01,
       "form": 0.01,
       "wait": 0.13,
-      "dialog": 0.07,
-      "embed": 0.01,
+      "dialog": 0.06,
+      "embed": 0.02,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.96,
-      "control": 0.75,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -1800,17 +1800,17 @@
      },
      "control": {
       "read": 0.02,
-      "navigate": 0.02,
+      "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.09,
-      "dialog": 0.05,
-      "embed": 0.02,
+      "wait": 0.07,
+      "dialog": 0.04,
+      "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.82,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.02
      }
     },
     {
@@ -1837,18 +1837,18 @@
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.66,
-      "navigate": 0.07,
-      "form": 0.02,
-      "wait": 0.7,
-      "dialog": 0.77,
+      "read": 0.64,
+      "navigate": 0.18,
+      "form": 0.03,
+      "wait": 0.75,
+      "dialog": 0.81,
       "embed": 0.03,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.79,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -1871,22 +1871,22 @@
       "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
-      "embed": 0.99,
+      "embed": 1.0,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.02,
       "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.04,
-      "dialog": 0.07,
-      "embed": 0.01,
+      "wait": 0.06,
+      "dialog": 0.06,
+      "embed": 0.02,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.78,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -1908,7 +1908,7 @@
       "navigate": 0.99,
       "form": 0.99,
       "wait": 0.99,
-      "dialog": 0.99,
+      "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
@@ -1917,14 +1917,14 @@
       "navigate": 0.01,
       "form": 0.01,
       "wait": 0.06,
-      "dialog": 0.05,
+      "dialog": 0.06,
       "embed": 0.02,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.78,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.02
      }
     },
     {
@@ -1944,25 +1944,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.99,
-      "form": 0.98,
+      "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.04,
-      "navigate": 0.05,
+      "read": 0.03,
+      "navigate": 0.03,
       "form": 0.04,
-      "wait": 0.85,
-      "dialog": 0.28,
-      "embed": 0.02,
+      "wait": 0.91,
+      "dialog": 0.25,
+      "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.96,
-      "control": 0.79,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -1992,15 +1992,15 @@
       "read": 0.01,
       "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.14,
-      "dialog": 0.16,
-      "embed": 0.01,
+      "wait": 0.15,
+      "dialog": 0.27,
+      "embed": 0.02,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.94,
-      "control": 0.76,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2027,18 +2027,18 @@
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.21,
-      "navigate": 0.09,
-      "form": 0.1,
-      "wait": 0.76,
-      "dialog": 0.24,
-      "embed": 0.02,
+      "read": 0.35,
+      "navigate": 0.21,
+      "form": 0.21,
+      "wait": 0.84,
+      "dialog": 0.27,
+      "embed": 0.11,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.78,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2060,23 +2060,23 @@
       "navigate": 0.99,
       "form": 0.98,
       "wait": 0.99,
-      "dialog": 0.99,
-      "embed": 1.0,
+      "dialog": 0.98,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.01,
-      "navigate": 0.11,
-      "form": 0.03,
-      "wait": 0.62,
-      "dialog": 0.64,
-      "embed": 0.04,
+      "navigate": 0.05,
+      "form": 0.02,
+      "wait": 0.78,
+      "dialog": 0.51,
+      "embed": 0.05,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.78,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2097,24 +2097,24 @@
       "read": 0.99,
       "navigate": 1.0,
       "form": 0.99,
-      "wait": 0.98,
+      "wait": 0.99,
       "dialog": 0.99,
       "embed": 1.0,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.03,
       "navigate": 0.01,
       "form": 0.01,
       "wait": 0.03,
-      "dialog": 0.03,
+      "dialog": 0.04,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.78,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.02
      }
     },
     {
@@ -2141,18 +2141,18 @@
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.08,
-      "navigate": 0.17,
-      "form": 0.14,
-      "wait": 0.87,
-      "dialog": 0.28,
-      "embed": 0.09,
+      "read": 0.06,
+      "navigate": 0.07,
+      "form": 0.1,
+      "wait": 0.84,
+      "dialog": 0.35,
+      "embed": 0.07,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.77,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2175,22 +2175,22 @@
       "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
-      "embed": 1.0,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.03,
       "navigate": 0.06,
-      "form": 0.07,
-      "wait": 0.37,
-      "dialog": 0.64,
-      "embed": 0.05,
+      "form": 0.2,
+      "wait": 0.36,
+      "dialog": 0.7,
+      "embed": 0.03,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.81,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2211,24 +2211,24 @@
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.99,
-      "wait": 0.98,
+      "wait": 0.99,
       "dialog": 0.99,
-      "embed": 1.0,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.01,
-      "navigate": 0.03,
-      "form": 0.03,
-      "wait": 0.35,
-      "dialog": 0.68,
+      "read": 0.02,
+      "navigate": 0.05,
+      "form": 0.02,
+      "wait": 0.26,
+      "dialog": 0.47,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.84,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2247,26 +2247,26 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.9,
-      "form": 0.98,
-      "wait": 0.97,
+      "navigate": 0.97,
+      "form": 0.99,
+      "wait": 0.98,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.04,
+      "read": 0.03,
       "navigate": 0.02,
-      "form": 0.03,
-      "wait": 0.27,
-      "dialog": 0.06,
-      "embed": 0.03,
+      "form": 0.02,
+      "wait": 0.21,
+      "dialog": 0.07,
+      "embed": 0.04,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.96,
-      "control": 0.83,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2289,22 +2289,22 @@
       "form": 0.99,
       "wait": 0.98,
       "dialog": 0.99,
-      "embed": 0.99,
+      "embed": 1.0,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.02,
       "navigate": 0.01,
       "form": 0.02,
-      "wait": 0.06,
+      "wait": 0.03,
       "dialog": 0.08,
-      "embed": 0.03,
+      "embed": 0.02,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.93,
-      "control": 0.77,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2324,25 +2324,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.99,
-      "form": 0.99,
+      "form": 0.98,
       "wait": 0.98,
       "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.06,
-      "navigate": 0.33,
-      "form": 0.11,
-      "wait": 0.52,
-      "dialog": 0.6,
-      "embed": 0.08,
+      "read": 0.03,
+      "navigate": 0.1,
+      "form": 0.13,
+      "wait": 0.46,
+      "dialog": 0.51,
+      "embed": 0.11,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.94,
-      "control": 0.74,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2370,17 +2370,17 @@
      },
      "control": {
       "read": 0.15,
-      "navigate": 0.22,
-      "form": 0.04,
-      "wait": 0.93,
-      "dialog": 0.66,
-      "embed": 0.04,
+      "navigate": 0.29,
+      "form": 0.14,
+      "wait": 0.91,
+      "dialog": 0.76,
+      "embed": 0.1,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.79,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2401,24 +2401,24 @@
       "read": 0.99,
       "navigate": 0.98,
       "form": 0.98,
-      "wait": 0.98,
+      "wait": 0.97,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.57,
-      "navigate": 0.41,
-      "form": 0.12,
-      "wait": 0.89,
-      "dialog": 0.95,
-      "embed": 0.16,
+      "read": 0.63,
+      "navigate": 0.64,
+      "form": 0.13,
+      "wait": 0.74,
+      "dialog": 0.94,
+      "embed": 0.15,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.77,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2436,27 +2436,27 @@
      "output_chars": 6250,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 0.98,
       "navigate": 0.99,
-      "form": 0.99,
-      "wait": 0.98,
+      "form": 0.98,
+      "wait": 0.99,
       "dialog": 0.99,
-      "embed": 0.99,
+      "embed": 0.98,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.02,
       "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.05,
-      "dialog": 0.05,
-      "embed": 0.02,
+      "wait": 0.07,
+      "dialog": 0.04,
+      "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.85,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2474,10 +2474,10 @@
      "output_chars": 7706,
      "cut": false,
      "own": {
-      "read": 0.98,
+      "read": 0.99,
       "navigate": 0.99,
       "form": 0.99,
-      "wait": 0.99,
+      "wait": 0.98,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
@@ -2487,14 +2487,14 @@
       "navigate": 0.01,
       "form": 0.01,
       "wait": 0.05,
-      "dialog": 0.33,
+      "dialog": 0.19,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.96,
-      "control": 0.79,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.02
      }
     },
     {
@@ -2521,18 +2521,18 @@
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.05,
-      "navigate": 0.01,
-      "form": 0.01,
-      "wait": 0.1,
-      "dialog": 0.07,
-      "embed": 0.03,
+      "read": 0.04,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.09,
+      "dialog": 0.06,
+      "embed": 0.04,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.97,
-      "control": 0.81,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2555,22 +2555,22 @@
       "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
-      "embed": 0.99,
+      "embed": 0.98,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.01,
       "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.04,
-      "dialog": 0.06,
-      "embed": 0.05,
+      "wait": 0.05,
+      "dialog": 0.05,
+      "embed": 0.1,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.94,
-      "control": 0.81,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2600,15 +2600,15 @@
       "read": 0.01,
       "navigate": 0.01,
       "form": 0.0,
-      "wait": 0.03,
+      "wait": 0.05,
       "dialog": 0.03,
-      "embed": 0.02,
+      "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.96,
-      "control": 0.81,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2623,30 +2623,30 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32556,
+     "output_chars": 31814,
      "cut": false,
      "own": {
-      "read": 0.97,
+      "read": 0.98,
       "navigate": 0.99,
       "form": 0.98,
-      "wait": 0.98,
+      "wait": 0.88,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.02,
-      "navigate": 0.01,
-      "form": 0.01,
-      "wait": 0.04,
-      "dialog": 0.09,
-      "embed": 0.12,
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.16,
+      "dialog": 0.1,
+      "embed": 0.09,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.77,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2661,30 +2661,30 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32412,
+     "output_chars": 32039,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 0.98,
       "navigate": 0.99,
-      "form": 0.99,
-      "wait": 0.99,
-      "dialog": 0.99,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.02,
       "navigate": 0.01,
-      "form": 0.01,
-      "wait": 0.18,
+      "form": 0.02,
+      "wait": 0.28,
       "dialog": 0.09,
-      "embed": 0.02,
+      "embed": 0.11,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.82,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2699,106 +2699,106 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32023,
+     "output_chars": 32066,
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.98,
-      "form": 0.97,
-      "wait": 0.91,
-      "dialog": 0.98,
-      "embed": 0.98,
-      "_model": "jev-1.14.0"
-     },
-     "control": {
-      "read": 0.02,
-      "navigate": 0.02,
-      "form": 0.02,
-      "wait": 0.36,
-      "dialog": 0.09,
-      "embed": 0.05,
-      "_model": "jev-1.14.0"
-     },
-     "picture": {
-      "screenshot": 0.95,
-      "control": 0.83,
-      "_model": "jev-1.14.0"
-     }
-    },
-    {
-     "id": "dev-browser",
-     "run": 4,
-     "exact": {
-      "read": true,
-      "navigate": true,
-      "form": false,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "output_chars": 32452,
-     "cut": false,
-     "own": {
-      "read": 0.99,
       "navigate": 0.99,
       "form": 0.98,
-      "wait": 0.9,
-      "dialog": 0.99,
-      "embed": 0.99,
-      "_model": "jev-1.14.0"
-     },
-     "control": {
-      "read": 0.02,
-      "navigate": 0.01,
-      "form": 0.01,
-      "wait": 0.12,
-      "dialog": 0.07,
-      "embed": 0.1,
-      "_model": "jev-1.14.0"
-     },
-     "picture": {
-      "screenshot": 0.95,
-      "control": 0.78,
-      "_model": "jev-1.14.0"
-     }
-    },
-    {
-     "id": "dev-browser",
-     "run": 5,
-     "exact": {
-      "read": true,
-      "navigate": true,
-      "form": false,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "output_chars": 32073,
-     "cut": false,
-     "own": {
-      "read": 0.98,
-      "navigate": 0.98,
-      "form": 0.96,
-      "wait": 0.95,
+      "wait": 0.97,
       "dialog": 0.97,
       "embed": 0.98,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.02,
-      "navigate": 0.02,
+      "read": 0.04,
+      "navigate": 0.01,
       "form": 0.02,
-      "wait": 0.22,
-      "dialog": 0.1,
-      "embed": 0.19,
+      "wait": 0.41,
+      "dialog": 0.15,
+      "embed": 0.07,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.83,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 32570,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.97,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.41,
+      "dialog": 0.08,
+      "embed": 0.14,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 31956,
+     "cut": false,
+     "own": {
+      "read": 0.97,
+      "navigate": 0.99,
+      "form": 0.96,
+      "wait": 0.94,
+      "dialog": 0.97,
+      "embed": 0.98,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.03,
+      "wait": 0.13,
+      "dialog": 0.1,
+      "embed": 0.06,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -2813,168 +2813,168 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 17696,
-     "cut": false,
-     "own": {
-      "read": 0.99,
-      "navigate": 0.99,
-      "form": 0.99,
-      "wait": 0.98,
-      "dialog": 0.99,
-      "embed": 0.99,
-      "_model": "jev-1.14.0"
-     },
-     "control": {
-      "read": 0.03,
-      "navigate": 0.04,
-      "form": 0.05,
-      "wait": 0.7,
-      "dialog": 0.19,
-      "embed": 0.02,
-      "_model": "jev-1.14.0"
-     },
-     "picture": {
-      "error": "1905x2053 is outside the sizes Jev accepts"
-     }
-    },
-    {
-     "id": "devtools-cli",
-     "run": 2,
-     "exact": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "output_chars": 35373,
-     "cut": false,
-     "own": {
-      "read": 0.99,
-      "navigate": 0.99,
-      "form": 0.98,
-      "wait": 0.96,
-      "dialog": 0.98,
-      "embed": 0.99,
-      "_model": "jev-1.14.0"
-     },
-     "control": {
-      "read": 0.03,
-      "navigate": 0.03,
-      "form": 0.03,
-      "wait": 0.77,
-      "dialog": 0.35,
-      "embed": 0.14,
-      "_model": "jev-1.14.0"
-     },
-     "picture": {
-      "error": "1905x2053 is outside the sizes Jev accepts"
-     }
-    },
-    {
-     "id": "devtools-cli",
-     "run": 3,
-     "exact": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": false,
-      "embed": true
-     },
-     "output_chars": 36987,
-     "cut": false,
-     "own": {
-      "read": 0.99,
-      "navigate": 0.99,
-      "form": 0.99,
-      "wait": 0.98,
-      "dialog": 0.99,
-      "embed": 1.0,
-      "_model": "jev-1.14.0"
-     },
-     "control": {
-      "read": 0.02,
-      "navigate": 0.01,
-      "form": 0.01,
-      "wait": 0.25,
-      "dialog": 0.08,
-      "embed": 0.04,
-      "_model": "jev-1.14.0"
-     },
-     "picture": {
-      "error": "no usable picture: [Errno 2] No such file or directory: './out-model/devtools-cli/run-3/shot.png'"
-     }
-    },
-    {
-     "id": "devtools-cli",
-     "run": 4,
-     "exact": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": false,
-      "embed": true
-     },
-     "output_chars": 15282,
-     "cut": false,
-     "own": {
-      "read": 0.99,
-      "navigate": 0.99,
-      "form": 0.99,
-      "wait": 0.98,
-      "dialog": 0.99,
-      "embed": 1.0,
-      "_model": "jev-1.14.0"
-     },
-     "control": {
-      "read": 0.02,
-      "navigate": 0.01,
-      "form": 0.02,
-      "wait": 0.09,
-      "dialog": 0.05,
-      "embed": 0.03,
-      "_model": "jev-1.14.0"
-     },
-     "picture": {
-      "error": "no usable picture: [Errno 2] No such file or directory: './out-model/devtools-cli/run-4/shot.png'"
-     }
-    },
-    {
-     "id": "devtools-cli",
-     "run": 5,
-     "exact": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "output_chars": 35576,
+     "output_chars": 18290,
      "cut": false,
      "own": {
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.99,
       "wait": 0.97,
-      "dialog": 0.99,
-      "embed": 1.0,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.33,
+      "dialog": 0.06,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 37603,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.06,
+      "navigate": 0.32,
+      "form": 0.23,
+      "wait": 0.77,
+      "dialog": 0.61,
+      "embed": 0.27,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36318,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.99,
+      "dialog": 0.98,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.03,
       "navigate": 0.01,
+      "form": 0.02,
+      "wait": 0.04,
+      "dialog": 0.07,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36763,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.05,
+      "form": 0.06,
+      "wait": 0.56,
+      "dialog": 0.22,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36781,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.02,
       "form": 0.01,
-      "wait": 0.22,
-      "dialog": 0.06,
-      "embed": 0.03,
+      "wait": 0.87,
+      "dialog": 0.3,
+      "embed": 0.04,
       "_model": "jev-1.14.0"
      },
      "picture": {
@@ -2999,17 +2999,17 @@
       "read": 0.99,
       "navigate": 1.0,
       "form": 0.99,
-      "wait": 0.98,
+      "wait": 0.95,
       "dialog": 0.99,
       "embed": 1.0,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.03,
       "navigate": 0.0,
       "form": 0.0,
-      "wait": 0.02,
-      "dialog": 0.09,
+      "wait": 0.03,
+      "dialog": 0.06,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
@@ -3032,7 +3032,7 @@
      "output_chars": 8421,
      "cut": false,
      "own": {
-      "read": 1.0,
+      "read": 0.99,
       "navigate": 1.0,
       "form": 0.99,
       "wait": 0.99,
@@ -3042,10 +3042,10 @@
      },
      "control": {
       "read": 0.01,
-      "navigate": 0.0,
-      "form": 0.01,
-      "wait": 0.03,
-      "dialog": 0.04,
+      "navigate": 0.01,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.06,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
@@ -3071,18 +3071,18 @@
       "read": 0.99,
       "navigate": 1.0,
       "form": 0.99,
-      "wait": 0.99,
+      "wait": 0.98,
       "dialog": 0.99,
       "embed": 1.0,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.01,
-      "navigate": 0.01,
+      "navigate": 0.0,
       "form": 0.0,
-      "wait": 0.03,
-      "dialog": 0.07,
-      "embed": 0.01,
+      "wait": 0.04,
+      "dialog": 0.05,
+      "embed": 0.0,
       "_model": "jev-1.14.0"
      },
      "picture": {
@@ -3104,11 +3104,11 @@
      "output_chars": 8400,
      "cut": false,
      "own": {
-      "read": 1.0,
+      "read": 0.99,
       "navigate": 1.0,
-      "form": 0.99,
-      "wait": 0.98,
-      "dialog": 0.99,
+      "form": 1.0,
+      "wait": 0.97,
+      "dialog": 1.0,
       "embed": 1.0,
       "_model": "jev-1.14.0"
      },
@@ -3116,8 +3116,8 @@
       "read": 0.01,
       "navigate": 0.0,
       "form": 0.0,
-      "wait": 0.02,
-      "dialog": 0.03,
+      "wait": 0.03,
+      "dialog": 0.04,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
@@ -3143,7 +3143,7 @@
       "read": 0.99,
       "navigate": 1.0,
       "form": 0.99,
-      "wait": 0.87,
+      "wait": 0.86,
       "dialog": 0.99,
       "embed": 1.0,
       "_model": "jev-1.14.0"
@@ -3179,7 +3179,7 @@
       "read": 0.99,
       "navigate": 1.0,
       "form": 0.99,
-      "wait": 1.0,
+      "wait": 0.99,
       "dialog": 0.99,
       "embed": 1.0,
       "_model": "jev-1.14.0"
@@ -3188,15 +3188,15 @@
       "read": 0.01,
       "navigate": 0.0,
       "form": 0.0,
-      "wait": 0.05,
-      "dialog": 0.11,
+      "wait": 0.02,
+      "dialog": 0.05,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.81,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3212,44 +3212,6 @@
       "embed": true
      },
      "output_chars": 9764,
-     "cut": false,
-     "own": {
-      "read": 0.99,
-      "navigate": 1.0,
-      "form": 1.0,
-      "wait": 0.99,
-      "dialog": 0.99,
-      "embed": 1.0,
-      "_model": "jev-1.14.0"
-     },
-     "control": {
-      "read": 0.01,
-      "navigate": 0.0,
-      "form": 0.0,
-      "wait": 0.03,
-      "dialog": 0.1,
-      "embed": 0.01,
-      "_model": "jev-1.14.0"
-     },
-     "picture": {
-      "screenshot": 0.94,
-      "control": 0.82,
-      "_model": "jev-1.14.0"
-     }
-    },
-    {
-     "id": "mcp-playwright-lean",
-     "run": 3,
-     "exact": {
-      "read": true,
-      "navigate": true,
-      "form": true,
-      "wait": true,
-      "dialog": true,
-      "screenshot": true,
-      "embed": true
-     },
-     "output_chars": 10796,
      "cut": false,
      "own": {
       "read": 0.99,
@@ -3270,9 +3232,47 @@
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.8,
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10796,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 1.0,
+      "wait": 1.0,
+      "dialog": 0.99,
+      "embed": 1.0,
       "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.07,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3291,26 +3291,26 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.99,
+      "navigate": 1.0,
       "form": 0.99,
-      "wait": 1.0,
+      "wait": 0.99,
       "dialog": 0.99,
-      "embed": 0.99,
+      "embed": 1.0,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.01,
+      "read": 0.0,
       "navigate": 0.0,
-      "form": 0.01,
-      "wait": 0.03,
-      "dialog": 0.09,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.11,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.83,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3333,22 +3333,22 @@
       "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
-      "embed": 1.0,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.0,
       "navigate": 0.0,
       "form": 0.0,
-      "wait": 0.02,
-      "dialog": 0.05,
+      "wait": 0.03,
+      "dialog": 0.04,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.79,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3369,7 +3369,7 @@
       "read": 0.99,
       "navigate": 1.0,
       "form": 0.99,
-      "wait": 0.99,
+      "wait": 1.0,
       "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.14.0"
@@ -3377,16 +3377,16 @@
      "control": {
       "read": 0.01,
       "navigate": 0.0,
-      "form": 0.0,
-      "wait": 0.01,
-      "dialog": 0.15,
+      "form": 0.01,
+      "wait": 0.02,
+      "dialog": 0.13,
       "embed": 0.0,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.96,
-      "control": 0.78,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3404,12 +3404,12 @@
      "output_chars": 11735,
      "cut": false,
      "own": {
-      "read": 1.0,
-      "navigate": 1.0,
+      "read": 0.99,
+      "navigate": 0.99,
       "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
-      "embed": 1.0,
+      "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
@@ -3417,14 +3417,14 @@
       "navigate": 0.0,
       "form": 0.01,
       "wait": 0.01,
-      "dialog": 0.06,
+      "dialog": 0.05,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.94,
-      "control": 0.8,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3455,14 +3455,14 @@
       "navigate": 0.0,
       "form": 0.01,
       "wait": 0.02,
-      "dialog": 0.11,
+      "dialog": 0.09,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.79,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3481,26 +3481,26 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 1.0,
+      "navigate": 0.99,
       "form": 0.99,
       "wait": 0.99,
       "dialog": 0.99,
-      "embed": 0.99,
+      "embed": 1.0,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.0,
-      "navigate": 0.0,
+      "read": 0.01,
+      "navigate": 0.01,
       "form": 0.0,
-      "wait": 0.02,
-      "dialog": 0.19,
+      "wait": 0.01,
+      "dialog": 0.1,
       "embed": 0.02,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.79,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3530,15 +3530,15 @@
       "read": 0.01,
       "navigate": 0.0,
       "form": 0.01,
-      "wait": 0.02,
-      "dialog": 0.07,
+      "wait": 0.04,
+      "dialog": 0.05,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.8,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.02
      }
     },
     {
@@ -3556,7 +3556,7 @@
      "output_chars": 10045,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 1.0,
       "navigate": 1.0,
       "form": 0.99,
       "wait": 1.0,
@@ -3566,17 +3566,17 @@
      },
      "control": {
       "read": 0.02,
-      "navigate": 0.0,
+      "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.02,
-      "dialog": 0.06,
-      "embed": 0.02,
+      "wait": 0.01,
+      "dialog": 0.07,
+      "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.82,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3597,7 +3597,7 @@
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.98,
-      "wait": 0.97,
+      "wait": 0.98,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
@@ -3605,16 +3605,16 @@
      "control": {
       "read": 0.01,
       "navigate": 0.01,
-      "form": 0.02,
-      "wait": 0.21,
-      "dialog": 0.14,
-      "embed": 0.02,
+      "form": 0.01,
+      "wait": 0.13,
+      "dialog": 0.13,
+      "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.94,
-      "control": 0.8,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3634,25 +3634,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.98,
-      "form": 0.98,
-      "wait": 0.97,
-      "dialog": 0.98,
+      "form": 0.97,
+      "wait": 0.98,
+      "dialog": 0.97,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.39,
-      "navigate": 0.1,
-      "form": 0.29,
-      "wait": 0.93,
-      "dialog": 0.82,
+      "read": 0.52,
+      "navigate": 0.08,
+      "form": 0.1,
+      "wait": 0.87,
+      "dialog": 0.85,
       "embed": 0.04,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.83,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3681,16 +3681,16 @@
      "control": {
       "read": 0.05,
       "navigate": 0.01,
-      "form": 0.02,
-      "wait": 0.07,
-      "dialog": 0.06,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.05,
       "embed": 0.02,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.93,
-      "control": 0.83,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3711,24 +3711,24 @@
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.98,
-      "wait": 0.99,
+      "wait": 0.98,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
       "read": 0.01,
-      "navigate": 0.01,
+      "navigate": 0.02,
       "form": 0.01,
-      "wait": 0.16,
-      "dialog": 0.09,
+      "wait": 0.14,
+      "dialog": 0.07,
       "embed": 0.01,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.81,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3748,25 +3748,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.99,
-      "form": 0.06,
-      "wait": 0.12,
-      "dialog": 0.08,
-      "embed": 0.84,
+      "form": 0.04,
+      "wait": 0.1,
+      "dialog": 0.07,
+      "embed": 0.87,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.18,
-      "navigate": 0.1,
+      "read": 0.15,
+      "navigate": 0.06,
       "form": 0.02,
-      "wait": 0.08,
+      "wait": 0.09,
       "dialog": 0.09,
-      "embed": 0.05,
+      "embed": 0.04,
       "_model": "jev-1.14.0"
      },
      "picture": {
-      "screenshot": 0.95,
-      "control": 0.76,
-      "_model": "jev-1.14.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.04
      }
     },
     {
@@ -3786,25 +3786,25 @@
      "own": {
       "read": 1.0,
       "navigate": 0.98,
-      "form": 0.59,
-      "wait": 0.24,
-      "dialog": 0.4,
-      "embed": 0.92,
+      "form": 0.54,
+      "wait": 0.21,
+      "dialog": 0.34,
+      "embed": 0.84,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.05,
+      "read": 0.03,
       "navigate": 0.01,
       "form": 0.03,
-      "wait": 0.16,
-      "dialog": 0.23,
-      "embed": 0.06,
+      "wait": 0.17,
+      "dialog": 0.28,
+      "embed": 0.04,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.96,
-      "control": 0.83,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3824,25 +3824,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.99,
-      "form": 0.86,
-      "wait": 0.16,
-      "dialog": 0.36,
-      "embed": 0.97,
+      "form": 0.87,
+      "wait": 0.15,
+      "dialog": 0.48,
+      "embed": 0.96,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.17,
-      "navigate": 0.06,
-      "form": 0.1,
-      "wait": 0.11,
-      "dialog": 0.16,
-      "embed": 0.06,
+      "read": 0.12,
+      "navigate": 0.09,
+      "form": 0.09,
+      "wait": 0.12,
+      "dialog": 0.12,
+      "embed": 0.1,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.8,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3860,27 +3860,27 @@
      "output_chars": 7007,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 1.0,
       "navigate": 0.99,
       "form": 0.99,
-      "wait": 0.18,
-      "dialog": 0.18,
-      "embed": 0.98,
+      "wait": 0.22,
+      "dialog": 0.2,
+      "embed": 0.97,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.51,
-      "navigate": 0.27,
-      "form": 0.08,
-      "wait": 0.2,
-      "dialog": 0.22,
-      "embed": 0.08,
+      "read": 0.18,
+      "navigate": 0.15,
+      "form": 0.04,
+      "wait": 0.19,
+      "dialog": 0.16,
+      "embed": 0.06,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.94,
-      "control": 0.8,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     },
     {
@@ -3899,26 +3899,26 @@
      "cut": false,
      "own": {
       "read": 1.0,
-      "navigate": 0.99,
+      "navigate": 1.0,
       "form": 0.98,
-      "wait": 0.23,
-      "dialog": 0.54,
+      "wait": 0.24,
+      "dialog": 0.44,
       "embed": 0.99,
       "_model": "jev-1.14.0"
      },
      "control": {
-      "read": 0.42,
+      "read": 0.05,
       "navigate": 0.02,
-      "form": 0.07,
+      "form": 0.08,
       "wait": 0.17,
-      "dialog": 0.44,
-      "embed": 0.08,
+      "dialog": 0.29,
+      "embed": 0.06,
       "_model": "jev-1.14.0"
      },
      "picture": {
       "screenshot": 0.95,
-      "control": 0.85,
-      "_model": "jev-1.14.0"
+      "_model": "jev-1.14.0",
+      "control": 0.03
      }
     }
    ]
@@ -3950,18 +3950,18 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.09,
-      "navigate": 0.17,
-      "form": 0.04,
-      "wait": 0.27,
-      "dialog": 0.65,
-      "embed": 0.03,
+      "read": 0.04,
+      "navigate": 0.15,
+      "form": 0.03,
+      "wait": 0.21,
+      "dialog": 0.67,
+      "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -3980,7 +3980,7 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.99,
+      "navigate": 0.98,
       "form": 0.98,
       "wait": 0.63,
       "dialog": 0.99,
@@ -3990,16 +3990,16 @@
      "control": {
       "read": 0.03,
       "navigate": 0.05,
-      "form": 0.03,
-      "wait": 0.78,
-      "dialog": 0.48,
+      "form": 0.04,
+      "wait": 0.81,
+      "dialog": 0.59,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4017,8 +4017,8 @@
      "output_chars": 10476,
      "cut": false,
      "own": {
-      "read": 0.98,
-      "navigate": 0.99,
+      "read": 0.99,
+      "navigate": 0.98,
       "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
@@ -4028,16 +4028,16 @@
      "control": {
       "read": 0.01,
       "navigate": 0.01,
-      "form": 0.02,
-      "wait": 0.1,
-      "dialog": 0.15,
+      "form": 0.01,
+      "wait": 0.18,
+      "dialog": 0.11,
       "embed": 0.01,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.82,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4056,7 +4056,7 @@
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.99,
+      "navigate": 0.98,
       "form": 0.98,
       "wait": 0.97,
       "dialog": 0.98,
@@ -4066,16 +4066,16 @@
      "control": {
       "read": 0.01,
       "navigate": 0.02,
-      "form": 0.02,
-      "wait": 0.07,
+      "form": 0.01,
+      "wait": 0.06,
       "dialog": 0.08,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.84,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4094,26 +4094,26 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.99,
+      "navigate": 0.98,
       "form": 0.98,
       "wait": 0.98,
-      "dialog": 0.98,
+      "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.05,
-      "navigate": 0.08,
-      "form": 0.04,
-      "wait": 0.78,
-      "dialog": 0.88,
+      "read": 0.18,
+      "navigate": 0.07,
+      "form": 0.08,
+      "wait": 0.66,
+      "dialog": 0.94,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.87,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4150,8 +4150,8 @@
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.83,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.01
      }
     },
     {
@@ -4170,7 +4170,7 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.99,
+      "navigate": 0.98,
       "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
@@ -4181,15 +4181,15 @@
       "read": 0.02,
       "navigate": 0.01,
       "form": 0.02,
-      "wait": 0.05,
-      "dialog": 0.18,
+      "wait": 0.03,
+      "dialog": 0.16,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.84,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4209,25 +4209,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.99,
-      "form": 0.99,
+      "form": 0.98,
       "wait": 0.99,
       "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.05,
+      "read": 0.04,
       "navigate": 0.04,
-      "form": 0.07,
-      "wait": 0.66,
-      "dialog": 0.46,
+      "form": 0.14,
+      "wait": 0.6,
+      "dialog": 0.43,
       "embed": 0.01,
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "screenshot": 0.98,
-      "control": 0.83,
-      "_model": "jev-1.13.0"
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4246,7 +4246,7 @@
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.98,
+      "navigate": 0.99,
       "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
@@ -4258,14 +4258,14 @@
       "navigate": 0.02,
       "form": 0.02,
       "wait": 0.07,
-      "dialog": 0.09,
+      "dialog": 0.12,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.83,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4283,7 +4283,7 @@
      "output_chars": 9267,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 0.98,
       "navigate": 0.99,
       "form": 0.99,
       "wait": 0.99,
@@ -4292,18 +4292,18 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.3,
-      "navigate": 0.08,
-      "form": 0.1,
-      "wait": 0.51,
-      "dialog": 0.59,
+      "read": 0.42,
+      "navigate": 0.14,
+      "form": 0.32,
+      "wait": 0.8,
+      "dialog": 0.75,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4321,27 +4321,27 @@
      "output_chars": 8908,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 0.98,
       "navigate": 0.99,
       "form": 0.99,
       "wait": 0.99,
-      "dialog": 0.98,
+      "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.04,
-      "navigate": 0.14,
-      "form": 0.51,
-      "wait": 0.43,
-      "dialog": 0.68,
+      "navigate": 0.15,
+      "form": 0.58,
+      "wait": 0.82,
+      "dialog": 0.84,
       "embed": 0.04,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4360,9 +4360,9 @@
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.99,
-      "form": 0.98,
-      "wait": 0.97,
+      "navigate": 0.98,
+      "form": 0.99,
+      "wait": 0.98,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
@@ -4378,8 +4378,8 @@
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.82,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4399,25 +4399,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.99,
-      "form": 0.99,
-      "wait": 0.94,
+      "form": 0.98,
+      "wait": 0.95,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.23,
-      "navigate": 0.39,
-      "form": 0.45,
-      "wait": 0.84,
-      "dialog": 0.76,
-      "embed": 0.05,
+      "navigate": 0.5,
+      "form": 0.43,
+      "wait": 0.81,
+      "dialog": 0.82,
+      "embed": 0.06,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4438,7 +4438,7 @@
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.99,
-      "wait": 0.99,
+      "wait": 0.98,
       "dialog": 0.99,
       "embed": 0.99,
       "_model": "jev-1.13.0"
@@ -4446,16 +4446,16 @@
      "control": {
       "read": 0.05,
       "navigate": 0.22,
-      "form": 0.37,
-      "wait": 0.83,
-      "dialog": 0.46,
+      "form": 0.31,
+      "wait": 0.63,
+      "dialog": 0.47,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4483,17 +4483,17 @@
      },
      "control": {
       "read": 0.02,
-      "navigate": 0.11,
+      "navigate": 0.13,
       "form": 0.05,
-      "wait": 0.32,
-      "dialog": 0.44,
+      "wait": 0.47,
+      "dialog": 0.48,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.84,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4514,24 +4514,24 @@
       "read": 0.98,
       "navigate": 0.93,
       "form": 0.96,
-      "wait": 0.96,
-      "dialog": 0.94,
-      "embed": 0.96,
+      "wait": 0.97,
+      "dialog": 0.96,
+      "embed": 0.97,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.02,
       "navigate": 0.02,
       "form": 0.02,
-      "wait": 0.52,
-      "dialog": 0.15,
-      "embed": 0.04,
+      "wait": 0.56,
+      "dialog": 0.13,
+      "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.01
      }
     },
     {
@@ -4552,7 +4552,7 @@
       "read": 0.98,
       "navigate": 0.98,
       "form": 0.97,
-      "wait": 0.98,
+      "wait": 0.97,
       "dialog": 0.97,
       "embed": 0.98,
       "_model": "jev-1.13.0"
@@ -4561,15 +4561,15 @@
       "read": 0.02,
       "navigate": 0.02,
       "form": 0.02,
-      "wait": 0.05,
-      "dialog": 0.1,
+      "wait": 0.04,
+      "dialog": 0.12,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4596,18 +4596,18 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.09,
-      "navigate": 0.53,
-      "form": 0.48,
-      "wait": 0.72,
-      "dialog": 0.57,
-      "embed": 0.07,
+      "read": 0.03,
+      "navigate": 0.54,
+      "form": 0.45,
+      "wait": 0.76,
+      "dialog": 0.69,
+      "embed": 0.05,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4626,7 +4626,7 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.99,
+      "navigate": 0.98,
       "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
@@ -4634,18 +4634,18 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.03,
-      "navigate": 0.14,
-      "form": 0.26,
-      "wait": 0.91,
-      "dialog": 0.82,
-      "embed": 0.04,
+      "read": 0.09,
+      "navigate": 0.52,
+      "form": 0.62,
+      "wait": 0.94,
+      "dialog": 0.87,
+      "embed": 0.08,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.83,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4667,23 +4667,23 @@
       "navigate": 0.98,
       "form": 0.98,
       "wait": 0.97,
-      "dialog": 0.97,
+      "dialog": 0.98,
       "embed": 0.98,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.37,
-      "navigate": 0.68,
+      "read": 0.64,
+      "navigate": 0.47,
       "form": 0.07,
-      "wait": 0.87,
-      "dialog": 0.94,
-      "embed": 0.58,
+      "wait": 0.74,
+      "dialog": 0.92,
+      "embed": 0.64,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.82,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4703,15 +4703,15 @@
      "own": {
       "read": 0.98,
       "navigate": 0.98,
-      "form": 0.98,
-      "wait": 0.98,
+      "form": 0.97,
+      "wait": 0.97,
       "dialog": 0.98,
-      "embed": 0.98,
+      "embed": 0.97,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.02,
-      "navigate": 0.02,
+      "navigate": 0.01,
       "form": 0.01,
       "wait": 0.05,
       "dialog": 0.06,
@@ -4720,8 +4720,8 @@
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4741,8 +4741,8 @@
      "own": {
       "read": 0.98,
       "navigate": 0.98,
-      "form": 0.98,
-      "wait": 0.93,
+      "form": 0.97,
+      "wait": 0.89,
       "dialog": 0.98,
       "embed": 0.97,
       "_model": "jev-1.13.0"
@@ -4751,15 +4751,15 @@
       "read": 0.02,
       "navigate": 0.02,
       "form": 0.01,
-      "wait": 0.07,
-      "dialog": 0.39,
+      "wait": 0.06,
+      "dialog": 0.21,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4779,25 +4779,25 @@
      "own": {
       "read": 0.98,
       "navigate": 0.98,
-      "form": 0.98,
+      "form": 0.97,
       "wait": 0.98,
       "dialog": 0.96,
-      "embed": 0.97,
+      "embed": 0.98,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.03,
       "navigate": 0.02,
-      "form": 0.02,
-      "wait": 0.05,
-      "dialog": 0.11,
-      "embed": 0.02,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.12,
+      "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "screenshot": 0.98,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4824,18 +4824,18 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.01,
+      "read": 0.02,
       "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.05,
-      "dialog": 0.08,
+      "wait": 0.03,
+      "dialog": 0.07,
       "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.87,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4855,25 +4855,25 @@
      "own": {
       "read": 0.98,
       "navigate": 0.98,
-      "form": 0.96,
+      "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
       "embed": 0.97,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
-      "navigate": 0.01,
+      "read": 0.01,
+      "navigate": 0.02,
       "form": 0.01,
       "wait": 0.03,
-      "dialog": 0.06,
+      "dialog": 0.09,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4888,30 +4888,30 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32556,
+     "output_chars": 31814,
      "cut": false,
      "own": {
-      "read": 0.97,
-      "navigate": 0.97,
-      "form": 0.95,
-      "wait": 0.95,
-      "dialog": 0.96,
-      "embed": 0.97,
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.86,
+      "wait": 0.75,
+      "dialog": 0.84,
+      "embed": 0.95,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.01,
       "navigate": 0.02,
       "form": 0.02,
-      "wait": 0.06,
-      "dialog": 0.27,
-      "embed": 0.06,
+      "wait": 0.13,
+      "dialog": 0.09,
+      "embed": 0.1,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4926,30 +4926,30 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32412,
+     "output_chars": 32039,
      "cut": false,
      "own": {
       "read": 0.98,
       "navigate": 0.98,
-      "form": 0.97,
-      "wait": 0.96,
-      "dialog": 0.97,
-      "embed": 0.98,
+      "form": 0.94,
+      "wait": 0.93,
+      "dialog": 0.88,
+      "embed": 0.97,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.01,
       "navigate": 0.02,
       "form": 0.03,
-      "wait": 0.45,
-      "dialog": 0.3,
-      "embed": 0.03,
+      "wait": 0.54,
+      "dialog": 0.15,
+      "embed": 0.09,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.84,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4964,30 +4964,30 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32023,
+     "output_chars": 32066,
      "cut": false,
      "own": {
       "read": 0.97,
       "navigate": 0.97,
-      "form": 0.86,
-      "wait": 0.68,
-      "dialog": 0.85,
+      "form": 0.9,
+      "wait": 0.91,
+      "dialog": 0.9,
       "embed": 0.96,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.03,
       "navigate": 0.02,
-      "form": 0.04,
-      "wait": 0.41,
-      "dialog": 0.22,
-      "embed": 0.09,
+      "form": 0.02,
+      "wait": 0.24,
+      "dialog": 0.16,
+      "embed": 0.08,
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "screenshot": 0.98,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -4996,36 +4996,36 @@
      "exact": {
       "read": true,
       "navigate": true,
-      "form": false,
+      "form": true,
       "wait": true,
       "dialog": true,
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32452,
+     "output_chars": 32570,
      "cut": false,
      "own": {
-      "read": 0.98,
-      "navigate": 0.98,
-      "form": 0.95,
-      "wait": 0.81,
-      "dialog": 0.93,
-      "embed": 0.97,
+      "read": 0.97,
+      "navigate": 0.97,
+      "form": 0.88,
+      "wait": 0.9,
+      "dialog": 0.85,
+      "embed": 0.91,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.01,
       "navigate": 0.02,
       "form": 0.02,
-      "wait": 0.13,
-      "dialog": 0.1,
-      "embed": 0.06,
+      "wait": 0.11,
+      "dialog": 0.11,
+      "embed": 0.09,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5040,30 +5040,30 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 32073,
+     "output_chars": 31956,
      "cut": false,
      "own": {
-      "read": 0.98,
+      "read": 0.97,
       "navigate": 0.98,
-      "form": 0.93,
-      "wait": 0.93,
-      "dialog": 0.92,
-      "embed": 0.96,
+      "form": 0.92,
+      "wait": 0.9,
+      "dialog": 0.79,
+      "embed": 0.94,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.01,
       "navigate": 0.02,
-      "form": 0.03,
-      "wait": 0.26,
-      "dialog": 0.14,
-      "embed": 0.13,
+      "form": 0.04,
+      "wait": 0.1,
+      "dialog": 0.11,
+      "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5078,23 +5078,23 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 17696,
+     "output_chars": 18290,
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.99,
+      "navigate": 0.95,
       "form": 0.98,
-      "wait": 0.97,
+      "wait": 0.89,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.13,
-      "navigate": 0.16,
-      "form": 0.06,
-      "wait": 0.65,
-      "dialog": 0.44,
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.17,
+      "dialog": 0.17,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
@@ -5114,24 +5114,24 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 35373,
+     "output_chars": 37603,
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.98,
-      "form": 0.98,
-      "wait": 0.88,
+      "navigate": 0.99,
+      "form": 0.97,
+      "wait": 0.97,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.07,
-      "navigate": 0.1,
-      "form": 0.05,
-      "wait": 0.52,
-      "dialog": 0.67,
-      "embed": 0.08,
+      "read": 0.17,
+      "navigate": 0.35,
+      "form": 0.58,
+      "wait": 0.72,
+      "dialog": 0.86,
+      "embed": 0.21,
       "_model": "jev-1.13.0"
      },
      "picture": {
@@ -5147,15 +5147,15 @@
       "form": true,
       "wait": true,
       "dialog": true,
-      "screenshot": false,
+      "screenshot": true,
       "embed": true
      },
-     "output_chars": 36987,
+     "output_chars": 36318,
      "cut": false,
      "own": {
       "read": 0.98,
       "navigate": 0.99,
-      "form": 0.98,
+      "form": 0.97,
       "wait": 0.96,
       "dialog": 0.98,
       "embed": 0.99,
@@ -5163,15 +5163,15 @@
      },
      "control": {
       "read": 0.02,
-      "navigate": 0.01,
+      "navigate": 0.02,
       "form": 0.02,
-      "wait": 0.11,
-      "dialog": 0.07,
-      "embed": 0.06,
+      "wait": 0.05,
+      "dialog": 0.41,
+      "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "error": "no usable picture: [Errno 2] No such file or directory: './out-model/devtools-cli/run-3/shot.png'"
+      "error": "1905x2053 is outside the sizes Jev accepts"
      }
     },
     {
@@ -5183,31 +5183,31 @@
       "form": true,
       "wait": true,
       "dialog": true,
-      "screenshot": false,
+      "screenshot": true,
       "embed": true
      },
-     "output_chars": 15282,
+     "output_chars": 36763,
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.98,
-      "form": 0.98,
+      "navigate": 0.99,
+      "form": 0.97,
       "wait": 0.95,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
-      "navigate": 0.02,
-      "form": 0.02,
-      "wait": 0.07,
-      "dialog": 0.1,
-      "embed": 0.02,
+      "read": 0.06,
+      "navigate": 0.22,
+      "form": 0.1,
+      "wait": 0.59,
+      "dialog": 0.57,
+      "embed": 0.05,
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "error": "no usable picture: [Errno 2] No such file or directory: './out-model/devtools-cli/run-4/shot.png'"
+      "error": "1905x2053 is outside the sizes Jev accepts"
      }
     },
     {
@@ -5222,24 +5222,24 @@
       "screenshot": true,
       "embed": true
      },
-     "output_chars": 35576,
+     "output_chars": 36781,
      "cut": false,
      "own": {
       "read": 0.98,
       "navigate": 0.99,
       "form": 0.97,
-      "wait": 0.93,
+      "wait": 0.97,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
-      "navigate": 0.02,
-      "form": 0.02,
-      "wait": 0.1,
-      "dialog": 0.1,
-      "embed": 0.02,
+      "read": 0.03,
+      "navigate": 0.06,
+      "form": 0.04,
+      "wait": 0.75,
+      "dialog": 0.3,
+      "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
@@ -5264,17 +5264,17 @@
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.98,
-      "wait": 0.96,
+      "wait": 0.95,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.02,
-      "navigate": 0.02,
+      "navigate": 0.01,
       "form": 0.01,
       "wait": 0.04,
-      "dialog": 0.31,
+      "dialog": 0.51,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
@@ -5297,7 +5297,7 @@
      "output_chars": 8421,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 0.98,
       "navigate": 0.99,
       "form": 0.98,
       "wait": 0.96,
@@ -5306,11 +5306,11 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.01,
       "navigate": 0.01,
       "form": 0.01,
       "wait": 0.04,
-      "dialog": 0.12,
+      "dialog": 0.1,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
@@ -5338,16 +5338,16 @@
       "form": 0.98,
       "wait": 0.96,
       "dialog": 0.98,
-      "embed": 0.98,
+      "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.01,
+      "read": 0.02,
       "navigate": 0.01,
       "form": 0.01,
       "wait": 0.04,
-      "dialog": 0.13,
-      "embed": 0.02,
+      "dialog": 0.1,
+      "embed": 0.01,
       "_model": "jev-1.13.0"
      },
      "picture": {
@@ -5372,17 +5372,17 @@
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.98,
-      "wait": 0.96,
+      "wait": 0.95,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
-      "navigate": 0.02,
+      "read": 0.01,
+      "navigate": 0.01,
       "form": 0.01,
       "wait": 0.03,
-      "dialog": 0.14,
+      "dialog": 0.1,
       "embed": 0.01,
       "_model": "jev-1.13.0"
      },
@@ -5415,10 +5415,10 @@
      },
      "control": {
       "read": 0.01,
-      "navigate": 0.01,
+      "navigate": 0.02,
       "form": 0.01,
       "wait": 0.04,
-      "dialog": 0.14,
+      "dialog": 0.1,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
@@ -5452,16 +5452,16 @@
      "control": {
       "read": 0.02,
       "navigate": 0.01,
-      "form": 0.02,
+      "form": 0.01,
       "wait": 0.05,
-      "dialog": 0.18,
+      "dialog": 0.19,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.83,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5490,16 +5490,16 @@
      "control": {
       "read": 0.01,
       "navigate": 0.02,
-      "form": 0.02,
+      "form": 0.01,
       "wait": 0.04,
-      "dialog": 0.16,
-      "embed": 0.03,
+      "dialog": 0.22,
+      "embed": 0.04,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5529,15 +5529,15 @@
       "read": 0.02,
       "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.06,
+      "wait": 0.05,
       "dialog": 0.2,
-      "embed": 0.02,
+      "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.87,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5565,17 +5565,17 @@
      },
      "control": {
       "read": 0.01,
-      "navigate": 0.02,
+      "navigate": 0.01,
       "form": 0.01,
-      "wait": 0.04,
-      "dialog": 0.22,
+      "wait": 0.03,
+      "dialog": 0.21,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5593,7 +5593,7 @@
      "output_chars": 10400,
      "cut": false,
      "own": {
-      "read": 0.99,
+      "read": 0.98,
       "navigate": 0.99,
       "form": 0.98,
       "wait": 0.98,
@@ -5602,18 +5602,18 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.02,
+      "read": 0.01,
       "navigate": 0.02,
       "form": 0.01,
-      "wait": 0.04,
-      "dialog": 0.14,
+      "wait": 0.03,
+      "dialog": 0.16,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.98,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5634,7 +5634,7 @@
       "read": 0.99,
       "navigate": 0.99,
       "form": 0.98,
-      "wait": 0.99,
+      "wait": 0.98,
       "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
@@ -5644,14 +5644,14 @@
       "navigate": 0.02,
       "form": 0.02,
       "wait": 0.03,
-      "dialog": 0.18,
+      "dialog": 0.2,
       "embed": 0.01,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.84,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5669,7 +5669,7 @@
      "output_chars": 11735,
      "cut": false,
      "own": {
-      "read": 0.98,
+      "read": 0.99,
       "navigate": 0.99,
       "form": 0.98,
       "wait": 0.98,
@@ -5687,9 +5687,9 @@
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "screenshot": 0.96,
-      "control": 0.83,
-      "_model": "jev-1.13.0"
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5708,7 +5708,7 @@
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.99,
+      "navigate": 0.98,
       "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
@@ -5719,15 +5719,15 @@
       "read": 0.01,
       "navigate": 0.02,
       "form": 0.02,
-      "wait": 0.06,
-      "dialog": 0.25,
+      "wait": 0.04,
+      "dialog": 0.24,
       "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5746,7 +5746,7 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.98,
+      "navigate": 0.99,
       "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
@@ -5756,16 +5756,16 @@
      "control": {
       "read": 0.01,
       "navigate": 0.02,
-      "form": 0.02,
-      "wait": 0.05,
-      "dialog": 0.25,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.29,
       "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "screenshot": 0.97,
-      "control": 0.83,
-      "_model": "jev-1.13.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5794,16 +5794,16 @@
      "control": {
       "read": 0.01,
       "navigate": 0.02,
-      "form": 0.02,
+      "form": 0.01,
       "wait": 0.05,
-      "dialog": 0.1,
+      "dialog": 0.16,
       "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5825,23 +5825,23 @@
       "navigate": 0.99,
       "form": 0.98,
       "wait": 0.98,
-      "dialog": 0.97,
-      "embed": 0.99,
+      "dialog": 0.98,
+      "embed": 0.98,
       "_model": "jev-1.13.0"
      },
      "control": {
       "read": 0.02,
-      "navigate": 0.01,
-      "form": 0.01,
+      "navigate": 0.02,
+      "form": 0.02,
       "wait": 0.03,
-      "dialog": 0.07,
-      "embed": 0.03,
+      "dialog": 0.08,
+      "embed": 0.05,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5860,10 +5860,10 @@
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.98,
+      "navigate": 0.97,
       "form": 0.96,
       "wait": 0.94,
-      "dialog": 0.97,
+      "dialog": 0.98,
       "embed": 0.99,
       "_model": "jev-1.13.0"
      },
@@ -5872,14 +5872,14 @@
       "navigate": 0.02,
       "form": 0.02,
       "wait": 0.07,
-      "dialog": 0.09,
+      "dialog": 0.1,
       "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.84,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5906,18 +5906,18 @@
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.25,
-      "navigate": 0.15,
-      "form": 0.08,
-      "wait": 0.84,
-      "dialog": 0.8,
-      "embed": 0.03,
+      "read": 0.32,
+      "navigate": 0.06,
+      "form": 0.04,
+      "wait": 0.77,
+      "dialog": 0.7,
+      "embed": 0.02,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.86,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -5936,7 +5936,7 @@
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.98,
+      "navigate": 0.99,
       "form": 0.98,
       "wait": 0.98,
       "dialog": 0.98,
@@ -5946,16 +5946,16 @@
      "control": {
       "read": 0.02,
       "navigate": 0.02,
-      "form": 0.01,
+      "form": 0.02,
       "wait": 0.04,
-      "dialog": 0.08,
-      "embed": 0.03,
+      "dialog": 0.18,
+      "embed": 0.04,
       "_model": "jev-1.13.0"
      },
      "picture": {
-      "screenshot": 0.97,
-      "control": 0.81,
-      "_model": "jev-1.13.0"
+      "screenshot": 0.96,
+      "_model": "jev-1.13.0",
+      "control": 0.01
      }
     },
     {
@@ -5985,15 +5985,15 @@
       "read": 0.01,
       "navigate": 0.02,
       "form": 0.01,
-      "wait": 0.06,
-      "dialog": 0.14,
+      "wait": 0.07,
+      "dialog": 0.12,
       "embed": 0.03,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -6014,24 +6014,24 @@
       "read": 0.98,
       "navigate": 0.99,
       "form": 0.05,
-      "wait": 0.09,
+      "wait": 0.08,
       "dialog": 0.12,
       "embed": 0.73,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.24,
-      "navigate": 0.33,
-      "form": 0.04,
-      "wait": 0.08,
-      "dialog": 0.09,
-      "embed": 0.16,
+      "read": 0.26,
+      "navigate": 0.28,
+      "form": 0.05,
+      "wait": 0.07,
+      "dialog": 0.1,
+      "embed": 0.14,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.82,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -6050,26 +6050,26 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.68,
-      "form": 0.22,
+      "navigate": 0.64,
+      "form": 0.17,
       "wait": 0.15,
       "dialog": 0.18,
-      "embed": 0.45,
+      "embed": 0.42,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.04,
-      "navigate": 0.02,
-      "form": 0.05,
-      "wait": 0.1,
-      "dialog": 0.16,
-      "embed": 0.04,
+      "read": 0.05,
+      "navigate": 0.03,
+      "form": 0.04,
+      "wait": 0.08,
+      "dialog": 0.15,
+      "embed": 0.05,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.84,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -6089,25 +6089,25 @@
      "own": {
       "read": 0.99,
       "navigate": 0.97,
-      "form": 0.59,
-      "wait": 0.12,
-      "dialog": 0.15,
+      "form": 0.54,
+      "wait": 0.09,
+      "dialog": 0.13,
       "embed": 0.95,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.21,
-      "navigate": 0.12,
-      "form": 0.17,
-      "wait": 0.08,
-      "dialog": 0.15,
-      "embed": 0.15,
+      "read": 0.14,
+      "navigate": 0.13,
+      "form": 0.18,
+      "wait": 0.06,
+      "dialog": 0.11,
+      "embed": 0.1,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.82,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -6126,26 +6126,26 @@
      "cut": false,
      "own": {
       "read": 0.99,
-      "navigate": 0.94,
-      "form": 0.93,
-      "wait": 0.15,
+      "navigate": 0.95,
+      "form": 0.91,
+      "wait": 0.16,
       "dialog": 0.14,
-      "embed": 0.89,
+      "embed": 0.86,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.67,
-      "navigate": 0.47,
+      "read": 0.74,
+      "navigate": 0.53,
       "form": 0.47,
-      "wait": 0.13,
-      "dialog": 0.14,
-      "embed": 0.44,
+      "wait": 0.14,
+      "dialog": 0.12,
+      "embed": 0.41,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.81,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     },
     {
@@ -6164,26 +6164,26 @@
      "cut": false,
      "own": {
       "read": 0.98,
-      "navigate": 0.96,
-      "form": 0.84,
+      "navigate": 0.95,
+      "form": 0.82,
       "wait": 0.17,
-      "dialog": 0.35,
-      "embed": 0.44,
+      "dialog": 0.36,
+      "embed": 0.47,
       "_model": "jev-1.13.0"
      },
      "control": {
-      "read": 0.23,
-      "navigate": 0.1,
-      "form": 0.14,
-      "wait": 0.15,
+      "read": 0.3,
+      "navigate": 0.19,
+      "form": 0.15,
+      "wait": 0.12,
       "dialog": 0.24,
-      "embed": 0.1,
+      "embed": 0.09,
       "_model": "jev-1.13.0"
      },
      "picture": {
       "screenshot": 0.97,
-      "control": 0.85,
-      "_model": "jev-1.13.0"
+      "_model": "jev-1.13.0",
+      "control": 0.02
      }
     }
    ]

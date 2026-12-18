@@ -61,7 +61,8 @@
     "snapshot_interactive": true,
     "snapshot_compact": true,
     "read": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "agent-browser-chrome-batch",
@@ -115,7 +116,8 @@
     "snapshot_interactive": true,
     "snapshot_compact": true,
     "read": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "dev-browser",
@@ -178,7 +180,8 @@
     "snapshot_incremental": false,
     "snapshot_full": true,
     "text": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "octop-observe",
@@ -242,7 +245,8 @@
     "structured": false,
     "observe_occluded": false,
     "observe_delta": false
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "octop-full",
@@ -318,7 +322,8 @@
     "structured": false,
     "observe_occluded": false,
     "observe_delta": false
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "mcp-devtools",
@@ -366,7 +371,8 @@
    },
    "page_complete": {
     "snapshot": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "mcp-playwright",
@@ -414,7 +420,8 @@
    },
    "page_complete": {
     "snapshot": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "mcp-playwright-lean",
@@ -462,7 +469,8 @@
    },
    "page_complete": {
     "snapshot": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "devtools-cli",
@@ -511,7 +519,8 @@
    "page_complete": {
     "snapshot": true,
     "snapshot_verbose": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "browser-use",
@@ -567,7 +576,8 @@
     "page_info": false,
     "text": true,
     "html": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "browse",
@@ -627,7 +637,8 @@
     "markdown": true,
     "title": false,
     "url": false
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "playwright-cli",
@@ -678,7 +689,8 @@
     "snapshot": true,
     "snapshot_depth_4": true,
     "snapshot_boxes": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "browser-control-inspect",
@@ -743,7 +755,8 @@
     "page_info": false,
     "document": true,
     "accessibility": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "browser-control-refs",
@@ -820,7 +833,8 @@
     "page_info": false,
     "document": true,
     "accessibility": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "pinchtab-full",
@@ -887,7 +901,8 @@
     "text": true,
     "text_full": true,
     "html": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "pinchtab-cli",
@@ -967,7 +982,8 @@
     "text": true,
     "text_full": true,
     "html": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "playwriter",
@@ -1032,7 +1048,8 @@
     "html": false,
     "aria": false,
     "inspect": false
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "playwright-lib-chrome",
@@ -1093,7 +1110,8 @@
     "inner_text": true,
     "text_content": true,
     "html": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "selenium-lib-chrome",
@@ -1150,7 +1168,8 @@
     "text_content": true,
     "accessibility_full": true,
     "html": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "e2e-locators",
@@ -1197,7 +1216,8 @@
     "min": 5.3438,
     "max": 5.5371,
     "runs": 3
-   }
+   },
+   "memory_note": "no page open"
   },
   {
    "id": "agent-browser-firefox",
@@ -1251,7 +1271,8 @@
     "snapshot_interactive": true,
     "snapshot_compact": true,
     "read": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "playwright-lib-firefox",
@@ -1312,7 +1333,8 @@
     "inner_text": true,
     "text_content": true,
     "html": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "agent-browser-obscura",
@@ -1370,7 +1392,8 @@
     "snapshot_interactive": true,
     "snapshot_compact": true,
     "read": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "agent-browser-lightpanda",
@@ -1435,7 +1458,8 @@
     "snapshot_interactive": false,
     "snapshot_compact": true,
     "read": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "mcp-crane",
@@ -1487,7 +1511,8 @@
    },
    "page_complete": {
     "snapshot": true
-   }
+   },
+   "memory_note": ""
   },
   {
    "id": "playwright-lib-webkit",
@@ -1495,7 +1520,8 @@
    "group": "other engine",
    "version": "27.2",
    "load_average_at_start": 3.83154296875,
-   "start_error": "start failed: no daemon after 90 s; see ./out/playwright-lib-webkit/daemon.log"
+   "start_error": "start failed: no daemon after 90 s; see ./out/playwright-lib-webkit/daemon.log",
+   "memory_note": ""
   },
   {
    "id": "selenium-lib-servo",
@@ -1503,7 +1529,8 @@
    "group": "other engine",
    "version": "0.9.0",
    "load_average_at_start": 4.1201171875,
-   "start_error": "start failed: no daemon after 90 s; see ./out/selenium-lib-servo/daemon.log"
+   "start_error": "start failed: no daemon after 90 s; see ./out/selenium-lib-servo/daemon.log",
+   "memory_note": ""
   },
   {
    "id": "ardia",
@@ -1557,7 +1584,8 @@
     "min": 55.6578,
     "max": 55.6578,
     "runs": 1
-   }
+   },
+   "memory_note": ""
   }
  ]
 }

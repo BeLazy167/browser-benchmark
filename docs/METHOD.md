@@ -60,6 +60,7 @@ A task that a tool cannot do is recorded with the tool's own error text, and the
   A command-line tool is one command on the model's PATH, wired to a browser session the adapter started. An MCP
   server is attached as an MCP server, and the model then has no shell. A library is a `python` that has it installed.
 - `check.py` scores the run the same way as a scripted flow: from the site's record and the answers file.
+- Seconds are the wall time of the model's session. For a command-line tool the browser session is already running. For an MCP server, a library and e2e, the time includes starting the browser.
 - Tokens, cost and model calls come from the session's own usage record. Input tokens count every token the
   model read across all its calls, cached or not. Cost is the list price the session reports.
 - e2e brings its own agent, so its two model modes run through e2e, not through Claude Code. Its test file opens
