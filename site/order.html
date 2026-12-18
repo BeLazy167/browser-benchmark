@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Order form</title><link rel="stylesheet" href="/_base.css"></head><body>
+<h1>Order form</h1>
+<form id="order">
+<label>Full name <input name="name" required></label>
+<label>Email <input name="email" type="email" required></label>
+<label>Size <select name="size"><option value="">Choose a size</option><option value="s">Small</option><option value="m">Medium</option><option value="l">Large</option></select></label>
+<label><input type="checkbox" name="gift"> Gift wrap</label>
+<fieldset><legend>Shipping</legend>
+<label><input type="radio" name="shipping" value="standard" checked> Standard</label>
+<label><input type="radio" name="shipping" value="express"> Express</label></fieldset>
+<button type="submit">Place order</button>
+</form>
+<p id="result" role="status"></p>
+<script>
+document.getElementById("order").addEventListener("submit", async (e) => {
+  e.preventDefault(); const f = new FormData(e.target);
+  const body = { name: f.get("name"), email: f.get("email"), size: f.get("size"), gift: f.get("gift") === "on", shipping: f.get("shipping") };
+  const r = await fetch("/api/order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json(); document.getElementById("result").textContent = "Order " + j.order + " confirmed";
+});
+</script></body></html>

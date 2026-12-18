@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Account</title><link rel="stylesheet" href="/_base.css"></head><body>
+<h1>Account</h1>
+<button id="show">Show recovery code</button>
+<dialog id="dlg" aria-label="Recovery code"><p>Your recovery code is <strong id="code"></strong></p><button id="close">Close</button></dialog>
+<label>Confirmation code <input id="confirm-input" name="code"></label>
+<button id="confirm">Confirm</button><p id="result" role="status"></p>
+<script>
+document.getElementById("show").addEventListener("click", async () => {
+  const r = await fetch("/api/code"); const j = await r.json();
+  document.getElementById("code").textContent = j.code; document.getElementById("dlg").showModal();
+});
+document.getElementById("close").addEventListener("click", () => document.getElementById("dlg").close());
+document.getElementById("confirm").addEventListener("click", async () => {
+  const r = await fetch("/api/confirm", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: document.getElementById("confirm-input").value }) });
+  const j = await r.json(); document.getElementById("result").textContent = j.ok ? "Code accepted" : "Code rejected";
+});
+</script></body></html>

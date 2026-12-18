@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Other origin</title></head><body>
+<h1>Other origin</h1><img alt="pixel" src="http://localhost:{{port}}/pixel.png"><p id="state" role="status"></p>
+<script>fetch("http://localhost:{{port}}/api/ping").then(() => { document.getElementById("state").textContent = "done"; }, () => { document.getElementById("state").textContent = "done"; });</script>
+</body></html>

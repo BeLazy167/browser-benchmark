@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Documentation</title><link rel="stylesheet" href="/_base.css"></head><body>
+<nav aria-label="Main"><a href="/">Catalog</a><a href="/docs/changelog" id="changelog-link">Changelog</a></nav>
+<div id="view"><h1>Documentation</h1><p>Guides for the parts catalog.</p></div>
+<script>
+// A client-side route: no page load, the heading and release come from a fetch.
+async function showChangelog() {
+  history.pushState({}, "", "/docs/changelog");
+  const r = await fetch("/api/version"); const j = await r.json();
+  document.getElementById("view").innerHTML = "<h1>Changelog</h1><p>Latest release: <strong id=\"release\">" + j.version + "</strong></p>";
+  document.title = "Changelog";
+}
+document.getElementById("changelog-link").addEventListener("click", (e) => { e.preventDefault(); showChangelog(); });
+if (location.pathname === "/docs/changelog") showChangelog();
+</script></body></html>

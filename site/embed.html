@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Embedded</title><link rel="stylesheet" href="/_base.css"></head><body>
+<h1>Embedded content</h1>
+<iframe src="/frame" title="Frame" width="400" height="80"></iframe>
+<token-card></token-card>
+<script>
+customElements.define("token-card", class extends HTMLElement {
+  connectedCallback() { this.attachShadow({ mode: "open" }).innerHTML = "<p>Shadow token: <strong>{{shadow}}</strong></p>"; }
+});
+</script></body></html>

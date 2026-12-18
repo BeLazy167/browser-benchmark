@@ -1,0 +1,1516 @@
+{
+ "machine": {
+  "cpu": "AMD Ryzen 9 3900X 12-Core Processor",
+  "cores": 24,
+  "memory_gib": 121,
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "load_average_at_start": 0.80859375,
+  "cpu_weight_raised": true
+ },
+ "tools": [
+  {
+   "id": "agent-browser-chrome",
+   "label": "agent-browser",
+   "group": "agent tool on Chrome",
+   "version": "0.45.0",
+   "load_average_at_start": 12.3212890625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 7929,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 359.2,
+   "processes": 14,
+   "warm": {
+    "mean": 2.1668,
+    "stddev": 0.0522,
+    "median": 2.1557,
+    "min": 2.1073,
+    "max": 2.3002,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 59682,
+    "snapshot_interactive": 52421,
+    "snapshot_compact": 59682,
+    "read": 23217,
+    "guide": 18292
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 2.8876,
+    "stddev": 0.0921,
+    "median": 2.9152,
+    "min": 2.7849,
+    "max": 2.9628,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_interactive": true,
+    "snapshot_compact": true,
+    "read": true
+   }
+  },
+  {
+   "id": "agent-browser-chrome-batch",
+   "label": "agent-browser, batched commands",
+   "group": "agent tool on Chrome",
+   "version": "0.45.0",
+   "load_average_at_start": 9.45263671875,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 7967,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 359.9,
+   "processes": 14,
+   "warm": {
+    "mean": 2.1314,
+    "stddev": 0.0368,
+    "median": 2.1321,
+    "min": 2.085,
+    "max": 2.1979,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 59726,
+    "snapshot_interactive": 52421,
+    "snapshot_compact": 59682,
+    "read": 23217,
+    "guide": 18292
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 3.7745,
+    "stddev": 1.0098,
+    "median": 3.2534,
+    "min": 3.1318,
+    "max": 4.9384,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_interactive": true,
+    "snapshot_compact": true,
+    "read": true
+   }
+  },
+  {
+   "id": "dev-browser",
+   "label": "dev-browser",
+   "group": "agent tool on Chrome",
+   "version": "1.0.0",
+   "load_average_at_start": 11.669921875,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 8528,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 350.9,
+   "processes": 11,
+   "warm": {
+    "mean": 4.1043,
+    "stddev": 0.0354,
+    "median": 4.0891,
+    "min": 4.0684,
+    "max": 4.1542,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 20075,
+    "snapshot_interactive": 20112,
+    "snapshot_no_urls": 20053,
+    "snapshot_depth_4": 8956,
+    "snapshot_boxes": 20094,
+    "snapshot_main_frame": 20075,
+    "snapshot_incremental": 20075,
+    "snapshot_full": 80379,
+    "text": 23516
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 4.6434,
+    "stddev": 0.0213,
+    "median": 4.6363,
+    "min": 4.6265,
+    "max": 4.6673,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": false,
+    "snapshot_interactive": false,
+    "snapshot_no_urls": false,
+    "snapshot_depth_4": false,
+    "snapshot_boxes": false,
+    "snapshot_main_frame": false,
+    "snapshot_incremental": false,
+    "snapshot_full": true,
+    "text": true
+   }
+  },
+  {
+   "id": "octop-observe",
+   "label": "Octop Browser, observe",
+   "group": "agent tool on Chrome",
+   "version": "1.0.1",
+   "load_average_at_start": 7.6259765625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 5094,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 329.1,
+   "processes": 12,
+   "warm": {
+    "mean": 2.828,
+    "stddev": 0.0662,
+    "median": 2.8289,
+    "min": 2.6784,
+    "max": 2.921,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 3490,
+    "full": 9485,
+    "minimal": 86,
+    "interactive": 10056,
+    "structured": 68807,
+    "observe_occluded": 3490,
+    "observe_delta": 71,
+    "guide": 18793
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 3.559,
+    "stddev": 0.123,
+    "median": 3.4914,
+    "min": 3.4846,
+    "max": 3.701,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": false,
+    "full": false,
+    "minimal": false,
+    "interactive": false,
+    "structured": false,
+    "observe_occluded": false,
+    "observe_delta": false
+   }
+  },
+  {
+   "id": "octop-full",
+   "label": "Octop Browser, full tree",
+   "group": "agent tool on Chrome",
+   "version": "1.0.1",
+   "load_average_at_start": 12.24560546875,
+   "checked_runs": 20,
+   "passes": {
+    "read": 0,
+    "navigate": 0,
+    "form": 20,
+    "wait": 0,
+    "dialog": 0,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "read": {
+     "wrong or missing answer": 20
+    },
+    "navigate": {
+     "wrong or missing answer": 20
+    },
+    "wait": {
+     "wrong or missing answer": 20
+    },
+    "dialog": {
+     "wrong or missing answer": 20
+    },
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 4468,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 319.0,
+   "processes": 12,
+   "warm": {
+    "mean": 2.8162,
+    "stddev": 0.0196,
+    "median": 2.8178,
+    "min": 2.7897,
+    "max": 2.8573,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 9485,
+    "observe": 3490,
+    "minimal": 86,
+    "interactive": 10056,
+    "structured": 68807,
+    "observe_occluded": 3490,
+    "observe_delta": 71,
+    "guide": 18793
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 3.3791,
+    "stddev": 0.1038,
+    "median": 3.4209,
+    "min": 3.261,
+    "max": 3.4555,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": false,
+    "observe": false,
+    "minimal": false,
+    "interactive": false,
+    "structured": false,
+    "observe_occluded": false,
+    "observe_delta": false
+   }
+  },
+  {
+   "id": "mcp-devtools",
+   "label": "Chrome DevTools MCP",
+   "group": "agent tool on Chrome",
+   "version": "1.17.0",
+   "load_average_at_start": 7.580078125,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 11729,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 415.4,
+   "processes": 13,
+   "warm": {
+    "mean": 5.0028,
+    "stddev": 0.0193,
+    "median": 4.9997,
+    "min": 4.984,
+    "max": 5.0444,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 50340,
+    "guide": 36744
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 5.9634,
+    "stddev": 0.0371,
+    "median": 5.9612,
+    "min": 5.9274,
+    "max": 6.0015,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true
+   }
+  },
+  {
+   "id": "mcp-playwright",
+   "label": "Playwright MCP",
+   "group": "agent tool on Chrome",
+   "version": "0.0.88",
+   "load_average_at_start": 3.99365234375,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 20032,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 564.1,
+   "processes": 13,
+   "warm": {
+    "mean": 8.5358,
+    "stddev": 0.0538,
+    "median": 8.5433,
+    "min": 8.4603,
+    "max": 8.6089,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 80295,
+    "guide": 22932
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 9.5287,
+    "stddev": 0.3906,
+    "median": 9.3562,
+    "min": 9.254,
+    "max": 9.9759,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true
+   }
+  },
+  {
+   "id": "mcp-playwright-lean",
+   "label": "Playwright MCP, lean replies",
+   "group": "agent tool on Chrome",
+   "version": "0.0.88",
+   "load_average_at_start": 6.5673828125,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 14085,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 522.1,
+   "processes": 13,
+   "warm": {
+    "mean": 8.7257,
+    "stddev": 0.0947,
+    "median": 8.7148,
+    "min": 8.568,
+    "max": 8.8599,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 80295,
+    "guide": 22932
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 9.9493,
+    "stddev": 0.0489,
+    "median": 9.9245,
+    "min": 9.9177,
+    "max": 10.0056,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true
+   }
+  },
+  {
+   "id": "devtools-cli",
+   "label": "Chrome DevTools CLI",
+   "group": "agent tool on Chrome",
+   "version": "1.17.0",
+   "load_average_at_start": 27.25439453125,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 14050,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 417.0,
+   "processes": 12,
+   "warm": {
+    "mean": 10.047,
+    "stddev": 0.9556,
+    "median": 9.7807,
+    "min": 9.0344,
+    "max": 11.571,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 50341,
+    "snapshot_verbose": 130901
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 10.4407,
+    "stddev": 0.1559,
+    "median": 10.3707,
+    "min": 10.3321,
+    "max": 10.6193,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_verbose": true
+   }
+  },
+  {
+   "id": "browser-use",
+   "label": "Browser Use CLI",
+   "group": "agent tool on Chrome",
+   "version": "1.0.12",
+   "load_average_at_start": 10.33447265625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 7006,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 497.1,
+   "processes": 15,
+   "warm": {
+    "mean": 12.4346,
+    "stddev": 3.0899,
+    "median": 11.3705,
+    "min": 11.2494,
+    "max": 21.187,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 76744,
+    "raw_ax": 1522591,
+    "page_info": 123,
+    "text": 23516,
+    "html": 42258,
+    "guide": 11906
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 19.6235,
+    "stddev": 5.0838,
+    "median": 22.5552,
+    "min": 13.7532,
+    "max": 22.562,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "raw_ax": true,
+    "page_info": false,
+    "text": true,
+    "html": true
+   }
+  },
+  {
+   "id": "browse",
+   "label": "browse (Stagehand CLI)",
+   "group": "agent tool on Chrome",
+   "version": "0.12.0",
+   "load_average_at_start": 5.41357421875,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 13916,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 662.6,
+   "processes": 16,
+   "warm": {
+    "mean": 14.9402,
+    "stddev": 2.0867,
+    "median": 13.9133,
+    "min": 13.2771,
+    "max": 18.6165,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 68658,
+    "snapshot_full": 252054,
+    "text": 23237,
+    "html": 43044,
+    "markdown": 31744,
+    "title": 27,
+    "url": 42,
+    "guide": 22421
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 16.3951,
+    "stddev": 2.4918,
+    "median": 14.9759,
+    "min": 14.937,
+    "max": 19.2723,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_full": true,
+    "text": true,
+    "html": true,
+    "markdown": true,
+    "title": false,
+    "url": false
+   }
+  },
+  {
+   "id": "playwright-cli",
+   "label": "Playwright CLI",
+   "group": "agent tool on Chrome",
+   "version": "0.1.27",
+   "load_average_at_start": 11.00439453125,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 19293,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 433.1,
+   "processes": 11,
+   "warm": {
+    "mean": 21.5098,
+    "stddev": 2.746,
+    "median": 22.893,
+    "min": 18.0399,
+    "max": 24.3926,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 80308,
+    "snapshot_depth_4": 56629,
+    "snapshot_boxes": 112338
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 22.5674,
+    "stddev": 0.7851,
+    "median": 22.7388,
+    "min": 21.7107,
+    "max": 23.2525,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_depth_4": true,
+    "snapshot_boxes": true
+   }
+  },
+  {
+   "id": "browser-control-inspect",
+   "label": "browser-control, inspect",
+   "group": "agent tool on Chrome",
+   "version": "0.1.1",
+   "load_average_at_start": 21.21044921875,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 45596,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 281.8,
+   "processes": 11,
+   "warm": {
+    "mean": 2.5355,
+    "stddev": 0.0946,
+    "median": 2.5448,
+    "min": 2.3174,
+    "max": 2.6429,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 5735,
+    "snapshot_refs": 5234,
+    "inspect_json": 12575,
+    "snapshot_json": 29743,
+    "text": 23516,
+    "page_info": 167,
+    "document": 1297324,
+    "accessibility": 2111165
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 3.4549,
+    "stddev": 0.0968,
+    "median": 3.4819,
+    "min": 3.3474,
+    "max": 3.5353,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": false,
+    "snapshot_refs": false,
+    "inspect_json": false,
+    "snapshot_json": false,
+    "text": true,
+    "page_info": false,
+    "document": true,
+    "accessibility": true
+   }
+  },
+  {
+   "id": "browser-control-refs",
+   "label": "browser-control, refs",
+   "group": "agent tool on Chrome",
+   "version": "0.1.1",
+   "load_average_at_start": 26.73779296875,
+   "checked_runs": 20,
+   "passes": {
+    "read": 0,
+    "navigate": 0,
+    "form": 20,
+    "wait": 0,
+    "dialog": 0,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "read": {
+     "wrong or missing answer": 20
+    },
+    "navigate": {
+     "wrong or missing answer": 20
+    },
+    "wait": {
+     "wrong or missing answer": 20
+    },
+    "dialog": {
+     "wrong or missing answer": 20
+    },
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 42991,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 280.6,
+   "processes": 11,
+   "warm": {
+    "mean": 2.6147,
+    "stddev": 0.0796,
+    "median": 2.6161,
+    "min": 2.443,
+    "max": 2.7244,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 5234,
+    "inspect": 5735,
+    "inspect_json": 12575,
+    "snapshot_json": 29743,
+    "text": 23516,
+    "page_info": 167,
+    "document": 1297324,
+    "accessibility": 2111165
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 3.4583,
+    "stddev": 0.1081,
+    "median": 3.4454,
+    "min": 3.3572,
+    "max": 3.5722,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": false,
+    "inspect": false,
+    "inspect_json": false,
+    "snapshot_json": false,
+    "text": true,
+    "page_info": false,
+    "document": true,
+    "accessibility": true
+   }
+  },
+  {
+   "id": "pinchtab-full",
+   "label": "PinchTab, full snapshot",
+   "group": "agent tool on Chrome",
+   "version": "0.15.2",
+   "load_average_at_start": 30.39599609375,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 18,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {
+    "navigate": {
+     "RuntimeError: RuntimeError: Error 500: action click: Cannot find context with specified id (-32000) (action_failed)\n": 2
+    }
+   },
+   "all_tasks_passed_runs": 18,
+   "bytes_per_flow_median": 13870,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 445.4,
+   "processes": 15,
+   "warm": {
+    "mean": 8.3635,
+    "stddev": 0.1198,
+    "median": 8.366,
+    "min": 8.0922,
+    "max": 8.5276,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 86325,
+    "snapshot_interactive": 43115,
+    "snapshot_text": 58158,
+    "snapshot_text_full": 117642,
+    "snapshot_json": 355419,
+    "snapshot_json_full": 676769,
+    "text": 23838,
+    "text_full": 23838,
+    "html": 42258
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 11.138,
+    "stddev": 0.3773,
+    "median": 11.1036,
+    "min": 10.7791,
+    "max": 11.5312,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_interactive": true,
+    "snapshot_text": true,
+    "snapshot_text_full": true,
+    "snapshot_json": true,
+    "snapshot_json_full": true,
+    "text": true,
+    "text_full": true,
+    "html": true
+   }
+  },
+  {
+   "id": "pinchtab-cli",
+   "label": "PinchTab, default snapshot",
+   "group": "agent tool on Chrome",
+   "version": "0.15.2",
+   "load_average_at_start": 27.86767578125,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 0,
+    "form": 0,
+    "wait": 0,
+    "dialog": 0,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "navigate": {
+     "wrong or missing answer": 18,
+     "RuntimeError: RuntimeError: Error 500: action click: Cannot find context with specified id (-32000) (action_failed)\n": 2
+    },
+    "form": {
+     "wrong or missing answer": 20
+    },
+    "wait": {
+     "wrong or missing answer": 20
+    },
+    "dialog": {
+     "wrong or missing answer": 20
+    },
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 8278,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 451.6,
+   "processes": 15,
+   "warm": {
+    "mean": 6.4059,
+    "stddev": 0.7441,
+    "median": 6.6373,
+    "min": 4.2922,
+    "max": 6.7177,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 42554,
+    "snapshot_full": 86325,
+    "snapshot_text": 57597,
+    "snapshot_text_full": 117642,
+    "snapshot_json": 354858,
+    "snapshot_json_full": 676769,
+    "text": 23838,
+    "text_full": 23838,
+    "html": 42258
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 9.2114,
+    "stddev": 0.0697,
+    "median": 9.2468,
+    "min": 9.1311,
+    "max": 9.2563,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_full": true,
+    "snapshot_text": true,
+    "snapshot_text_full": true,
+    "snapshot_json": true,
+    "snapshot_json_full": true,
+    "text": true,
+    "text_full": true,
+    "html": true
+   }
+  },
+  {
+   "id": "playwriter",
+   "label": "Playwriter",
+   "group": "agent tool on Chrome",
+   "version": "0.16.0",
+   "load_average_at_start": 7.7958984375,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 9062,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 541.5,
+   "processes": 16,
+   "warm": {
+    "mean": 12.3764,
+    "stddev": 1.3703,
+    "median": 11.7971,
+    "min": 11.4788,
+    "max": 15.314,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 9979,
+    "snapshot_full": 9979,
+    "clean_html": 9985,
+    "markdown": 9997,
+    "text": 9984,
+    "html": 9998,
+    "aria": 9973,
+    "inspect": 333
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 14.611,
+    "stddev": 0.5026,
+    "median": 14.7276,
+    "min": 14.0603,
+    "max": 15.0451,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": false,
+    "snapshot_full": false,
+    "clean_html": false,
+    "markdown": false,
+    "text": false,
+    "html": false,
+    "aria": false,
+    "inspect": false
+   }
+  },
+  {
+   "id": "playwright-lib-chrome",
+   "label": "Playwright library",
+   "group": "library on Chrome",
+   "version": "1.66.0",
+   "load_average_at_start": 10.24853515625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 5555,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 524.1,
+   "processes": 12,
+   "warm": {
+    "mean": 2.0457,
+    "stddev": 0.0356,
+    "median": 2.0348,
+    "min": 1.995,
+    "max": 2.106,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 83858,
+    "snapshot_ai": 80195,
+    "snapshot_json": 102896,
+    "inner_text": 23515,
+    "text_content": 22916,
+    "html": 42272
+   },
+   "header": "sent to the site; the second origin got no request",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 2.8569,
+    "stddev": 0.0205,
+    "median": 2.8559,
+    "min": 2.837,
+    "max": 2.8779,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_ai": true,
+    "snapshot_json": true,
+    "inner_text": true,
+    "text_content": true,
+    "html": true
+   }
+  },
+  {
+   "id": "selenium-lib-chrome",
+   "label": "Selenium library",
+   "group": "library on Chrome",
+   "version": "4.55.0",
+   "load_average_at_start": 7.37353515625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 6241,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 487.9,
+   "processes": 14,
+   "warm": {
+    "mean": 2.4091,
+    "stddev": 0.0841,
+    "median": 2.4305,
+    "min": 2.2752,
+    "max": 2.5398,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 76501,
+    "inner_text": 23515,
+    "rendered_text": 23515,
+    "text_content": 22916,
+    "accessibility_full": 79529,
+    "html": 42257
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 3.3399,
+    "stddev": 0.0211,
+    "median": 3.3278,
+    "min": 3.3277,
+    "max": 3.3643,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "inner_text": true,
+    "rendered_text": true,
+    "text_content": true,
+    "accessibility_full": true,
+    "html": true
+   }
+  },
+  {
+   "id": "agent-browser-firefox",
+   "label": "Firefox, through agent-browser",
+   "group": "other engine",
+   "version": "162.0.1",
+   "load_average_at_start": 6.13916015625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 20
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 20,
+   "bytes_per_flow_median": 8163,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 676.6,
+   "processes": 12,
+   "warm": {
+    "mean": 2.7513,
+    "stddev": 0.1635,
+    "median": 2.7669,
+    "min": 2.5344,
+    "max": 3.0503,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 59661,
+    "snapshot_interactive": 52421,
+    "snapshot_compact": 59661,
+    "read": 23217,
+    "guide": 18292
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 4.7454,
+    "stddev": 0.0608,
+    "median": 4.7236,
+    "min": 4.6985,
+    "max": 4.8141,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_interactive": true,
+    "snapshot_compact": true,
+    "read": true
+   }
+  },
+  {
+   "id": "playwright-lib-firefox",
+   "label": "Firefox, through the Playwright library",
+   "group": "other engine",
+   "version": "162.0",
+   "load_average_at_start": 5.36767578125,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 5556,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 714.8,
+   "processes": 8,
+   "warm": {
+    "mean": 2.4252,
+    "stddev": 0.0256,
+    "median": 2.423,
+    "min": 2.386,
+    "max": 2.471,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 83858,
+    "snapshot_ai": 80195,
+    "snapshot_json": 102896,
+    "inner_text": 23515,
+    "text_content": 22916,
+    "html": 42272
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 4.6672,
+    "stddev": 0.4674,
+    "median": 4.4471,
+    "min": 4.3505,
+    "max": 5.204,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_ai": true,
+    "snapshot_json": true,
+    "inner_text": true,
+    "text_content": true,
+    "html": true
+   }
+  },
+  {
+   "id": "agent-browser-obscura",
+   "label": "Obscura, through agent-browser",
+   "group": "other engine",
+   "version": "0.2.9",
+   "load_average_at_start": 4.306640625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 20,
+    "embed": 0
+   },
+   "errors": {
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 8699,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 65.5,
+   "processes": 2,
+   "warm": {
+    "mean": 1.974,
+    "stddev": 0.0237,
+    "median": 1.973,
+    "min": 1.9447,
+    "max": 2.0156,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 89179,
+    "snapshot_interactive": 52397,
+    "snapshot_compact": 89179,
+    "read": 23217,
+    "guide": 18292
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 2.615,
+    "stddev": 0.1058,
+    "median": 2.6129,
+    "min": 2.5103,
+    "max": 2.7219,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_interactive": true,
+    "snapshot_compact": true,
+    "read": true
+   }
+  },
+  {
+   "id": "agent-browser-lightpanda",
+   "label": "Lightpanda, through agent-browser",
+   "group": "other engine",
+   "version": "1.0.9",
+   "load_average_at_start": 5.31591796875,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 0,
+    "embed": 0
+   },
+   "errors": {
+    "screenshot": {
+     "quarter 0: got (255, 255, 255), want (123, 44, 191)": 5,
+     "quarter 0: got (255, 255, 255), want (233, 196, 106)": 5,
+     "quarter 0: got (255, 255, 255), want (38, 70, 83)": 4,
+     "quarter 0: got (255, 255, 255), want (42, 157, 143)": 2,
+     "quarter 0: got (255, 255, 255), want (214, 40, 40)": 4
+    },
+    "embed": {
+     "wrong or missing answer": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 10157,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 48.4,
+   "processes": 2,
+   "warm": {
+    "mean": 1.5876,
+    "stddev": 0.0272,
+    "median": 1.5854,
+    "min": 1.543,
+    "max": 1.64,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 70603,
+    "snapshot_interactive": 27137,
+    "snapshot_compact": 70603,
+    "read": 23217,
+    "guide": 18292
+   },
+   "header": "stays on the site",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 2.7636,
+    "stddev": 0.9517,
+    "median": 2.2971,
+    "min": 2.1352,
+    "max": 3.8585,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true,
+    "snapshot_interactive": false,
+    "snapshot_compact": true,
+    "read": true
+   }
+  },
+  {
+   "id": "mcp-crane",
+   "label": "Crane, through its own MCP server",
+   "group": "other engine",
+   "version": "0.1.0",
+   "load_average_at_start": 9.75634765625,
+   "checked_runs": 20,
+   "passes": {
+    "read": 20,
+    "navigate": 20,
+    "form": 20,
+    "wait": 20,
+    "dialog": 20,
+    "screenshot": 0,
+    "embed": 20
+   },
+   "errors": {
+    "screenshot": {
+     "RuntimeError: RuntimeError: take_screenshot: Error: take_screenshot is not supported by Crane's MCP server: Crane is headless and has no renderer to capture screenshots.": 20
+    }
+   },
+   "all_tasks_passed_runs": 0,
+   "bytes_per_flow_median": 11450,
+   "actions_per_flow": 38,
+   "memory_pss_mib": 71.1,
+   "processes": 2,
+   "warm": {
+    "mean": 4.3029,
+    "stddev": 0.0101,
+    "median": 4.2995,
+    "min": 4.2927,
+    "max": 4.3269,
+    "runs": 10
+   },
+   "page_bytes": {
+    "snapshot": 50340,
+    "guide": 30108
+   },
+   "header": "no such feature",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 4.5157,
+    "stddev": 0.0051,
+    "median": 4.5169,
+    "min": 4.5102,
+    "max": 4.5201,
+    "runs": 3
+   },
+   "page_complete": {
+    "snapshot": true
+   }
+  },
+  {
+   "id": "playwright-lib-webkit",
+   "label": "WebKit, through the Playwright library",
+   "group": "other engine",
+   "version": "27.2",
+   "load_average_at_start": 3.83154296875,
+   "start_error": "start failed: no daemon after 90 s; see ./out/playwright-lib-webkit/daemon.log"
+  },
+  {
+   "id": "selenium-lib-servo",
+   "label": "Servo, through Selenium",
+   "group": "other engine",
+   "version": "0.9.0",
+   "load_average_at_start": 4.1201171875,
+   "start_error": "start failed: no daemon after 90 s; see ./out/selenium-lib-servo/daemon.log"
+  },
+  {
+   "id": "ardia",
+   "label": "Ardia",
+   "group": "desktop browser",
+   "version": "0.2.51",
+   "load_average_at_start": 3.2255859375,
+   "checked_runs": 5,
+   "passes": {
+    "read": 5,
+    "navigate": 5,
+    "form": 5,
+    "wait": 5,
+    "dialog": 5,
+    "screenshot": 5,
+    "embed": 5
+   },
+   "errors": {},
+   "all_tasks_passed_runs": 5,
+   "bytes_per_flow_median": 15917,
+   "actions_per_flow": 39,
+   "memory_pss_mib": 103.8,
+   "processes": 2,
+   "warm": {
+    "mean": 54.887,
+    "stddev": 0.0707,
+    "median": 54.8541,
+    "min": 54.8387,
+    "max": 54.9682,
+    "runs": 3
+   },
+   "page_bytes": {
+    "snapshot": 12176,
+    "snapshot_interactive": 10216,
+    "snapshot_compact": 12176,
+    "read": 12131,
+    "guide": 7895
+   },
+   "page_complete": {
+    "snapshot": false,
+    "snapshot_interactive": false,
+    "snapshot_compact": false,
+    "read": false
+   },
+   "header": "leaks to another origin",
+   "processes_left_after_stop": 0,
+   "cold": {
+    "mean": 55.6578,
+    "stddev": null,
+    "median": 55.6578,
+    "min": 55.6578,
+    "max": 55.6578,
+    "runs": 1
+   }
+  }
+ ]
+}

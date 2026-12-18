@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Inventory</title><link rel="stylesheet" href="/_base.css"></head><body>
+<h1>Inventory</h1>
+<ul id="items" aria-label="Items"><li>Anchor bolt</li><li>Bearing</li><li>Coupling</li></ul>
+<button id="more">Load more</button><p id="state" role="status"></p>
+<script>
+document.getElementById("more").addEventListener("click", async () => {
+  document.getElementById("state").textContent = "Loading";
+  const r = await fetch("/api/items"); const j = await r.json();   // the server answers after 700 ms
+  for (const name of j.items) { const li = document.createElement("li"); li.textContent = name; document.getElementById("items").appendChild(li); }
+  document.getElementById("state").textContent = "Loaded " + j.items.length + " more";
+});
+</script></body></html>
