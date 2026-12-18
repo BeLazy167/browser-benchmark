@@ -31,6 +31,10 @@ class Mcp:
     def stop(self):
         self.client.stop()
 
+    def shell(self):
+        """An MCP server is reached as an MCP server: model_run.py hands the model this command."""
+        return {"mcp": self.command}
+
     def call(self, name, arguments=None):
         text, is_error = self.client.call(name, arguments)
         if is_error:

@@ -109,5 +109,9 @@ class DevToolsCLI:
         return False
 
 
+    def shell(self):
+        """How a model reaches the session `start` made; model_run.py turns this into a command on its PATH."""
+        return {"name": "chrome-devtools", "argv": [self.node, str(CLI)], "env": self.env, "cwd": str(self.work)}
+
 if __name__ == "__main__":
     common.main(DevToolsCLI, daemon=False)

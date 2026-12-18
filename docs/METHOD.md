@@ -50,6 +50,24 @@ A task that a tool cannot do is recorded with the tool's own error text, and the
 | Before the first action | Bytes an agent loads before it can act: the tool definitions of an MCP server, or the tool's own guide for agents. |
 | Header for one site | A header is set for the site. The page then loads an image and fetches from a second origin. The site's record shows whether the header went there too. |
 
+## Model-driven runs
+
+`model_run.py` measures what the scripted flow cannot: what a model spends to do the same seven tasks with a tool.
+
+- The model gets [model/TASKS.md](../model/TASKS.md): the seven tasks in plain words and the keys of the answers
+  file. It gets the name of the tool and nothing about how the tool works.
+- Each run is one headless Claude Code session with no user settings, no skills and no project instructions.
+  A command-line tool is one command on the model's PATH, wired to a browser session the adapter started. An MCP
+  server is attached as an MCP server, and the model then has no shell. A library is a `python` that has it installed.
+- `check.py` scores the run the same way as a scripted flow: from the site's record and the answers file.
+- Tokens, cost and model calls come from the session's own usage record. Input tokens count every token the
+  model read across all its calls, cached or not. Cost is the list price the session reports.
+- e2e brings its own agent, so its two model modes run through e2e, not through Claude Code. Its test file opens
+  each task's first page and names the fields to extract. The model does the rest from the same task sentences.
+- `model/judge.py` asks a decision model (TypeSafe Jev) whether the text the tool printed supports each answer,
+  and whether the screenshot shows the page. Each run is judged a second time with another run's answers and a
+  blank picture, which must fail. `check.py` still decides what passed.
+
 ## Limits
 
 - One machine and one small site. The site has no third-party scripts, no login wall and no bot detection.
@@ -57,8 +75,10 @@ A task that a tool cannot do is recorded with the tool's own error text, and the
 - Wall time includes each tool's own waiting rule after an action. A tool that waits a fixed time after every
   click is slower here and may be more reliable on a slow site. The site does not test that.
 - A task that fails fast makes a flow shorter. Compare times only between tools with the same tasks passed.
-- The flow is scripted. It does not measure how well a model uses a tool, or how many tokens a model spends.
-  Bytes are a lower bound on tokens for the page reads alone.
+- The scripted flow does not measure how well a model uses a tool. The model-driven runs do, for one model,
+  one agent program and five runs per tool. Four tools ran at the same time, so their seconds include that load.
+- In a model-driven run the model is told not to use another HTTP client. Each transcript is searched for one;
+  nothing stops the model from using it.
 - Chrome-based tools are pointed at one Chrome for Testing binary where the tool allows it. Each tool still
   chooses its own flags and window size.
 - Memory is read once per tool with the last page open. It is not a peak.

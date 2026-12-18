@@ -3,9 +3,11 @@
 
     python3 summarize.py --date 2026-12-17            # writes docs/results-<date>.json and prints the tables
     uv run --with matplotlib python3 summarize.py --date 2026-12-17 --chart   # also docs/assets/results-<date>.png
+    python3 summarize.py --date 2026-12-18 --model    # the model-driven runs: docs/model-results-<date>.json and two tables
 """
 import argparse
 import json
+import statistics
 from pathlib import Path
 
 import check
@@ -74,6 +76,54 @@ def reading_table(rows):
     return "\n".join(lines)
 
 
+def model_rows():
+    rows = [json.loads(p.read_text()) for p in sorted((ROOT / "results-model").glob("*.json")) if not p.name.startswith("judge")]
+    for r in rows:
+        r["scored"] = [run for run in r["runs"] if "tasks" in run]
+    middle = lambda r, key: statistics.median([run[key] for run in r["scored"] if run.get(key) is not None] or [0])
+    return sorted((r for r in rows if r["scored"]), key=lambda r: middle(r, "input_tokens")), middle
+
+
+def model_table():
+    """One row per tool: a model did the seven tasks from model/TASKS.md with it. Medians over the scored runs."""
+    rows, middle = model_rows()
+    lines = ["| Tool | Driven by | Full passes | Tasks always passed | Seconds | Model calls | Tool calls | Input tokens | Output tokens | Cost per run, USD |",
+             "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
+    for r in rows:
+        runs = r["scored"]
+        always = sum(all(run["tasks"][t] for run in runs) for t in check.TASKS)
+        calls = f"{middle(r, 'tool_calls'):.0f}" if any("tool_calls" in run for run in runs) else "n/a"
+        cost = f"{middle(r, 'cost_usd'):.3f}" if any(run.get("cost_usd") for run in runs) else "not reported"
+        lines.append(f"| {r['label']} | {r['model']} | {sum(run['passed'] == 7 for run in runs)}/{len(runs)} | {always}/7 | {middle(r, 'seconds'):.0f} | {middle(r, 'turns'):.0f} | "
+                     f"{calls} | {middle(r, 'input_tokens'):,.0f} | {middle(r, 'output_tokens'):,.0f} | {cost} |")
+    return "\n".join(lines)
+
+
+def judge_table():
+    """How a decision model's verdicts compare with check.py's. Yes is 0.95 or more, no is 0.05 or less, the rest is review."""
+    band = lambda value: "review" if value is None else "yes" if value >= 0.95 else "no" if value <= 0.05 else "review"
+    lines = ["| Judge | Case | Cases | Judge said yes | Review | Judge said no |", "| --- | --- | ---: | ---: | ---: | ---: |"]
+    for path in sorted((ROOT / "results-model").glob("judge*.json")):
+        data = json.loads(path.read_text())
+        cases = {"task passed the exact check": [], "task failed the exact check": [], "control: another run's answers": [],
+                 "picture passed the exact check": [], "picture failed the exact check": [], "control: a blank picture": []}
+        for run in data["runs"]:
+            for task in check.TASKS:
+                if task == "screenshot":
+                    if "error" not in run["picture"]:
+                        cases["picture passed the exact check" if run["exact"][task] else "picture failed the exact check"].append(run["picture"]["screenshot"])
+                        cases["control: a blank picture"].append(run["picture"]["control"])
+                elif "error" not in run["own"] and "error" not in run["control"]:
+                    cases["task passed the exact check" if run["exact"][task] else "task failed the exact check"].append(run["own"][task])
+                    cases["control: another run's answers"].append(run["control"][task])
+        model = next((run[k]["_model"] for run in data["runs"] for k in ("own", "picture") if run[k].get("_model")), data["model"])
+        for name, values in cases.items():
+            if values:
+                count = lambda b: sum(band(v) == b for v in values)
+                lines.append(f"| {model} | {name} | {len(values)} | {count('yes')} | {count('review')} | {count('no')} |")
+    return "\n".join(lines)
+
+
 def chart(rows, path):
     import matplotlib
     matplotlib.use("Agg")
@@ -102,7 +152,19 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True)
     ap.add_argument("--chart", action="store_true")
+    ap.add_argument("--model", action="store_true", help="the model-driven runs in results-model/ instead")
     args = ap.parse_args()
+    if args.model:
+        rows, _ = model_rows()
+        for r in rows:
+            r.pop("scored")
+            for run in r["runs"]:
+                run.pop("final", None)  # the model's last message is free text and can name local folders
+        judges = [json.loads(p.read_text()) for p in sorted((ROOT / "results-model").glob("judge*.json"))]
+        text = json.dumps({"tools": rows, "judges": judges}, indent=1).replace(str(ROOT), ".").replace(str(Path.home()), "~")
+        (ROOT / "docs" / f"model-results-{args.date}.json").write_text(text)
+        print(f"### A model does the tasks\n\n{model_table()}\n\n### A decision model as the judge\n\n{judge_table()}\n")
+        raise SystemExit
     rows = load()
     machine = json.loads((ROOT / "results" / "machine.json").read_text())
     (ROOT / "docs").mkdir(exist_ok=True)

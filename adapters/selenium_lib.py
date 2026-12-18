@@ -170,6 +170,11 @@ class Selenium:
         return True
 
 
+    def shell(self):
+        """A library has no session to reach: the model writes scripts and runs them with this Python."""
+        return {"name": "python", "argv": [str(TOOL / "venv/bin/python")], "session": False, "library": "the Selenium library for Python",
+                "note": f"Chrome is at {common.chrome()}. Start it headless."}
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["__serve__"] and Path(sys.prefix) != TOOL / "venv":
         python = TOOL / "venv/bin/python"
