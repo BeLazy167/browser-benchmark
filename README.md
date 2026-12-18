@@ -62,7 +62,7 @@ On December 18, Claude Sonnet 5.5 did the same seven tasks with each of the twel
 - The MCP servers took about twice the model calls of the command-line tools, because a shell call can chain several commands. The model read 223,409 to 303,159 input tokens per run with them against 120,496 with agent-browser. Prompt caching kept the price close.
 - Eleven tools passed all seven tasks in 5 of 5 runs. dev-browser sent an order with an empty size in 4 of 5 runs, and the model reported success each time.
 - e2e's own agent on Sonnet 5.5 passed 5 of 5 runs in 30 seconds. Its decision executor on TypeSafe Jev passed 0 of 5. It could not do the wait task or the dialog task.
-- Jev as a judge of the tool's printed output said yes to 337 of 356 passed tasks, and yes to all four failed ones. The failures show only in the site's record.
+- Jev 1.14.0 as a judge of the tool's printed output said yes to 337 of 356 passed tasks, and yes to all four failed ones. The failures show only in the site's record.
 
 The [model-run report](docs/MODEL-RUNS-2026-12-18.md) has the full tables, the e2e modes, the Jev verdicts and the limits. One model, five runs per tool, one small site.
 
@@ -92,7 +92,7 @@ flowchart TD
 
 Share [the repository](https://github.com/BeLazy167/browser-benchmark), the [December result image](docs/assets/results-2026-12-18.png), or the [December report](docs/REPORT-2026-12-17.md). Keep the limits with the numbers. Suggested text:
 
-> We ran 25 browser-tool configurations for coding agents through the same seven tasks on a local test site, with pass or fail decided by the site's own request record. Twelve passed everything in 20 of 20 runs. Among them one flow took from 2.2 s to 22.9 s, mostly because of each tool's fixed wait after a click. Lightpanda, Obscura and Crane used 48 to 71 MiB against 281 to 715 MiB for the rest, and each failed one or two tasks. One site, one workstation, scripted steps only. https://github.com/BeLazy167/browser-benchmark
+> On December 17 we ran 25 browser-tool configurations for coding agents through the same seven tasks on a local test site, with pass or fail decided by the site's own request record. Twelve passed everything in 20 of 20 runs. Among them one flow took from 2.2 s to 22.9 s, mostly because of each tool's fixed wait after a click. Lightpanda, Obscura and Crane used 48 to 71 MiB against 281 to 715 MiB for the rest, and each failed one or two tasks. One site, one workstation, scripted steps only. https://github.com/BeLazy167/browser-benchmark
 
 ## Requirements
 

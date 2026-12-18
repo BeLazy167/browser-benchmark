@@ -39,7 +39,7 @@ Input tokens count every token the model read across all its calls, cached or no
 
 **Lean replies cut tokens for Playwright MCP.** With no snapshot in action replies, a run read 223,409 input tokens against 301,526, and cost $0.088 against $0.099.
 
-**dev-browser sent a wrong order in 4 of 5 runs.** The site received the order with an empty size. The page still showed a confirmation, and the model reported the order number as a success. The scripted flow passed this task in 20 of 20 runs with its own way to choose the size. A model that writes its own script for dev-browser found that way once in five runs. An earlier batch of five runs, replaced after a setup fix, sent the wrong order all five times.
+**dev-browser sent a wrong order in 4 of 5 runs.** The site received the order with an empty size. The page still showed a confirmation, and the model reported the order number as a success. The scripted flow passed this task in 20 of 20 runs with its own way to choose the size. A model that writes its own script for dev-browser found that way once in five runs. An earlier batch of five runs sent the wrong order all five times. It was replaced when dev-browser was run again, after a test run deleted one of its transcripts.
 
 **The Chrome DevTools CLI passed, at the highest cost of the tools that passed.** A run took 46 seconds and $0.150. The tool printed about 37 KB of text per run, against about 9.8 KB for the MCP server of the same package.
 

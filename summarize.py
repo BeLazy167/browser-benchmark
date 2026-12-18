@@ -95,7 +95,7 @@ def model_table():
              "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for r in rows:
         runs = r["scored"]
-        always = sum(all(run["tasks"][t] for run in runs) for t in check.TASKS)
+        always = sum(all(run.get("tasks", {}).get(t) for run in r["runs"]) for t in check.TASKS)
         calls = f"{middle(r, 'tool_calls'):.0f}" if any("tool_calls" in run for run in runs) else "n/a"
         cost = f"{middle(r, 'cost_usd'):.3f}" if any(run.get("cost_usd") for run in runs) else "not reported"
         # A run that never started counts against the tool: the denominator is every run, scored or not.
