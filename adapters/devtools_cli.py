@@ -35,7 +35,7 @@ class DevToolsCLI:
 
     def start(self):
         self.run("start", "--headless", "--isolated", "--executablePath", common.chrome(),
-                 "--no-usage-statistics", "--no-performance-crux", "--workspace", str(self.work))
+                 "--no-usage-statistics", "--no-performance-crux", "--workspace", str(self.work.parent))  # the run's folder, as for the MCP server
         try:
             pages = self.run("list_pages")
             selected = re.search(r"^(\d+): .*\[selected\]", pages, re.M)
@@ -111,7 +111,7 @@ class DevToolsCLI:
 
     def shell(self):
         """How a model reaches the session `start` made; model_run.py turns this into a command on its PATH."""
-        return {"name": "chrome-devtools", "argv": [self.node, str(CLI)], "env": self.env, "cwd": str(self.work)}
+        return {"name": "chrome-devtools", "argv": [self.node, str(CLI)], "env": common.changed(self.env), "cwd": str(self.work)}
 
 if __name__ == "__main__":
     common.main(DevToolsCLI, daemon=False)

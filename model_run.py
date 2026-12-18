@@ -35,11 +35,12 @@ import json, os, sys
 s = json.load(open({spec!r}))
 if s.get("cwd"):
     os.chdir(s["cwd"])
-os.execve(s["argv"][0], s["argv"] + sys.argv[1:] + s.get("tail", []), s.get("env") or dict(os.environ))
+env = s.get("env") or dict()
+os.execve(s["argv"][0], s["argv"] + sys.argv[1:] + s.get("tail", []), env if s.get("bare_env") else dict(os.environ) | env)
 """
 E2E = {"e2e-agent-sonnet": ("llm", "e2e, its own agent", os.environ.get("BENCH_E2E_MODEL", "anthropic/claude-sonnet-5.5") + " through Vercel AI Gateway"),
        "e2e-agent-jev": ("jev", "e2e, its decision executor", "jev-latest, with " + os.environ.get("BENCH_E2E_TEXT_MODEL", "openai/gpt-6-luna") + " for text")}
-OTHER_HTTP = re.compile(r"\b(curl|wget|urllib|requests\.|httpx|fetch\()")
+OTHER_HTTP = re.compile(r"\b(curl|wget|urllib|requests\.|httpx|http\.client|fetch\()")
 
 
 def prepare(spec, out):
@@ -88,7 +89,7 @@ def ask_model(prompt, extra, out, model, limit):
         for block in blocks if isinstance(blocks, list) else []:
             if block.get("type") == "tool_use":
                 cost["tool_calls"] += 1
-                cost["other_http"] |= bool(OTHER_HTTP.search(str(block.get("input", {}).get("command", ""))))
+                cost["other_http"] |= bool(OTHER_HTTP.search(json.dumps(block.get("input", {}))))  # shell commands and written files
             elif block.get("type") == "tool_result":
                 content = block.get("content")
                 cost["tool_output_bytes"] += len((content if isinstance(content, str) else json.dumps(content)).encode())
@@ -153,7 +154,10 @@ def run_tool(tool, base, args):
         out.mkdir(parents=True)
         adapter = lambda verb: subprocess.run([sys.executable, str(ROOT / "adapters" / tool["adapter"]), verb, tool["variant"], "--base", base, "--out", str(out)],
                                               env=env, cwd=out, capture_output=True, text=True, timeout=300)
-        spec = json.loads(adapter("shell").stdout)
+        told = adapter("shell")
+        if told.returncode:
+            sys.exit(f"{tool['adapter']} cannot say how a model reaches it (see adapters/README.md, shell()): {told.stderr.strip()[-300:]}")
+        spec = json.loads(told.stdout)
         session = spec.get("session", "mcp" not in spec)
         if session:
             adapter("stop")  # a session left from an earlier run
@@ -190,9 +194,9 @@ def main():
             break
         except OSError:
             time.sleep(0.1)
-    (ROOT / "results-model").mkdir(exist_ok=True)
-    harness = subprocess.run(["claude", "--version"], capture_output=True, text=True).stdout.strip()
     try:
+        (ROOT / "results-model").mkdir(exist_ok=True)
+        harness = subprocess.run(["claude", "--version"], capture_output=True, text=True).stdout.strip() if any(t["id"] not in E2E for t in tools) else ""
         for tool in tools:
             print(f"== {tool['id']}", flush=True)
             result = run_e2e(tool["id"], base, args) | {"harness": "e2e"} if tool["id"] in E2E else run_tool(tool, base, args) | {"harness": harness}

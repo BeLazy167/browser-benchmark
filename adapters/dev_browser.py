@@ -129,7 +129,7 @@ class DevBrowser:
 
     def shell(self):
         """How a model reaches the session `start` made; model_run.py turns this into a command on its PATH."""
-        return {"name": "dev-browser", "argv": [str(CLI)], "env": self.env, "cwd": str(self.work), "note": "Pass --headless on every call that runs a script."}
+        return {"name": "dev-browser", "argv": [str(CLI)], "env": common.changed(self.env), "cwd": str(self.work), "note": "Pass --headless on every call that runs a script."}
 
 if __name__ == "__main__":
     common.main(DevBrowser, daemon=False)

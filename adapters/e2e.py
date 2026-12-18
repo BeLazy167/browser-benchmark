@@ -18,6 +18,9 @@ class ChromeSession:
         self.resources = ExitStack()
 
     def start(self):
+        project = Path(__file__).resolve().parents[1] / "e2e"
+        if not (project / "node_modules/.bin/e2e").exists():
+            raise FileNotFoundError("e2e is not installed; run: npm ci --prefix e2e")
         self.url = self.resources.enter_context(browser(Path.cwd()))
 
     def endpoint(self):

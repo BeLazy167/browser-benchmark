@@ -19,8 +19,12 @@ HEADINGS = {"agent tool on Chrome": "Agent tools on Chrome", "library on Chrome"
 
 
 def load():
-    order = {t["id"]: i for i, t in enumerate(json.loads((ROOT / "tools.json").read_text()))}
+    tools = json.loads((ROOT / "tools.json").read_text())
+    order = {t["id"]: i for i, t in enumerate(tools)}
+    notes = {t["id"]: t["memory_note"] for t in tools if "memory_note" in t}  # a reading taken under other conditions says so
     rows = [json.loads(p.read_text()) for p in sorted((ROOT / "results").glob("*.json")) if p.name != "machine.json"]
+    for r in rows:
+        r["memory_note"] = notes.get(r["id"], "")
     return sorted((r for r in rows if r["id"] in order), key=lambda r: (GROUPS.index(r["group"]) if r["group"] in GROUPS else 9, order[r["id"]]))
 
 
@@ -35,7 +39,7 @@ def seconds(timing):
 
 def memory(r):
     # A desktop browser that was already running is not inside the tool's scope, so it has no reading.
-    return "not measured" if r["group"] == "desktop browser" else f"{r['memory_pss_mib']:.0f}"
+    return "not measured" if r["group"] == "desktop browser" else f"{r['memory_pss_mib']:.0f}" + (f", {r['memory_note']}" if r.get("memory_note") else "")
 
 
 def table(rows):
@@ -94,7 +98,8 @@ def model_table():
         always = sum(all(run["tasks"][t] for run in runs) for t in check.TASKS)
         calls = f"{middle(r, 'tool_calls'):.0f}" if any("tool_calls" in run for run in runs) else "n/a"
         cost = f"{middle(r, 'cost_usd'):.3f}" if any(run.get("cost_usd") for run in runs) else "not reported"
-        lines.append(f"| {r['label']} | {r['model']} | {sum(run['passed'] == 7 for run in runs)}/{len(runs)} | {always}/7 | {middle(r, 'seconds'):.0f} | {middle(r, 'turns'):.0f} | "
+        # A run that never started counts against the tool: the denominator is every run, scored or not.
+        lines.append(f"| {r['label']} | {r['model']} | {sum(run['passed'] == 7 for run in runs)}/{len(r['runs'])} | {always}/7 | {middle(r, 'seconds'):.0f} | {middle(r, 'turns'):.0f} | "
                      f"{calls} | {middle(r, 'input_tokens'):,.0f} | {middle(r, 'output_tokens'):,.0f} | {cost} |")
     return "\n".join(lines)
 
@@ -140,7 +145,7 @@ def chart(rows, path):
     left.set_xlim(0, max(r["warm"]["median"] for r in rows) * 1.35)
     bars = right.barh(labels, [r["memory_pss_mib"] for r in rows], color="#264653")
     for bar, r in zip(bars, rows):
-        right.text(bar.get_width(), bar.get_y() + bar.get_height() / 2, f"  {r['memory_pss_mib']:.0f} MiB", va="center", fontsize=9)
+        right.text(bar.get_width(), bar.get_y() + bar.get_height() / 2, f"  {r['memory_pss_mib']:.0f} MiB" + (f", {r['memory_note']}" if r.get("memory_note") else ""), va="center", fontsize=9)
     right.set_xlabel("Memory of the tool and its browser (Pss, MiB)")
     right.set_xlim(0, max(r["memory_pss_mib"] for r in rows) * 1.25)
     fig.suptitle("Browser tools for coding agents: the same seven tasks on a local test site\nGreen: all 7 tasks passed in every checked run. Yellow: 5 or 6. Red: fewer.", fontsize=11)

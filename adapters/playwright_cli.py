@@ -96,7 +96,7 @@ class PlaywrightCLI:
 
     def shell(self):
         """How a model reaches the session `start` made; model_run.py turns this into a command on its PATH."""
-        return {"name": "playwright-cli", "argv": [self.node, str(CLI), "-s=benchmark"], "env": self.env, "cwd": str(self.work)}
+        return {"name": "playwright-cli", "argv": [self.node, str(CLI), "-s=benchmark"], "env": common.changed(self.env), "cwd": str(self.work)}
 
 if __name__ == "__main__":
     common.main(PlaywrightCLI, daemon=False)

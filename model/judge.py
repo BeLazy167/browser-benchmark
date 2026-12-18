@@ -91,13 +91,14 @@ def judge(key, model, run, answers, other):
     if not (256 <= width <= 1568 and 256 <= height <= 1568):
         out["picture"] = {"error": f"{width}x{height} is outside the sizes Jev accepts"}
         return out
-    image = lambda data: {"type": "image", "format": "png", "data_base64": base64.b64encode(data).decode()}
-    out["picture"] = ask(key, {
+    # One request per picture, with the same question, so the blank picture is judged without the real one in view.
+    look = lambda data: ask(key, {
         "model": model, "state": {"screenshot": "bench-shot"},
-        "assets": {"bench-shot": image(shot.read_bytes()), "bench-blank": image(blank_png())},
-        "questions": {"screenshot": {"type": "noul", "instructions": "Is `screenshot` " + PICTURE},
-                      "control": {"type": "noul", "instructions": "Is this " + PICTURE + " bench-blank"}}},
+        "assets": {"bench-shot": {"type": "image", "format": "png", "data_base64": base64.b64encode(data).decode()}},
+        "questions": {"screenshot": {"type": "noul", "instructions": "Is `screenshot` " + PICTURE}}},
         [("TypeSafe-Danger-Zone-Images", "true")])
+    own, blank = look(shot.read_bytes()), look(blank_png(width, height))
+    out["picture"] = {"error": own.get("error") or blank["error"]} if "error" in own or "error" in blank else own | {"control": blank["screenshot"]}
     return out
 
 
@@ -123,6 +124,8 @@ def main():
             folder = Path(args.runs) / data["id"] / f"run-{n}"
             if "tasks" in scored and (folder / "answers.json").exists() and (folder / "transcript.jsonl").exists():
                 runs.append((data["id"], n, folder, scored["tasks"], json.loads((folder / "answers.json").read_text())))
+    if len(runs) < 2:
+        sys.exit("the control needs the answers of a second run; judge at least two runs")
     judged = []
     for i, (tid, n, folder, tasks, answers) in enumerate(runs):
         other = runs[(i + 1) % len(runs)][4]  # another run's answers: its values differ, so the output must not support them

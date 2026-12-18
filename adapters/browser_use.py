@@ -160,7 +160,7 @@ while {text!r} not in js('document.body.innerText'):
 
     def shell(self):
         """How a model reaches the session `start` made; model_run.py turns this into a command on its PATH."""
-        return {"name": "browser-use", "argv": [str(CLI)], "env": self.env, "cwd": str(self.work)}
+        return {"name": "browser-use", "argv": [str(CLI)], "env": self.env, "bare_env": True, "cwd": str(self.work)}
 
 if __name__ == "__main__":
     common.main(BrowserUse, daemon=False)

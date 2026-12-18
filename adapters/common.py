@@ -40,6 +40,11 @@ class Recorder:
         return call
 
 
+def changed(env):
+    """The variables an adapter sets or changes. `shell()` returns these, never the whole environment, which can hold keys."""
+    return {name: value for name, value in env.items() if os.environ.get(name) != value}
+
+
 def near(text, label, pattern, window=400):
     """The first match of pattern within `window` characters after label, or None."""
     at = text.find(label)
