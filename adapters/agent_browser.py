@@ -86,6 +86,10 @@ class AgentBrowser:
             os.unlink(f.name)
         return True
 
+    def shell(self):
+        """How a model reaches the session `start` made; model_run.py turns this into a command on its PATH."""
+        return {"name": "agent-browser", "argv": self.base}
+
 
 class Batched(AgentBrowser):
     """The same commands, sent in one `agent-browser batch` call up to each point where the flow reads the page.
@@ -152,6 +156,9 @@ class Batched(AgentBrowser):
     def set_header(self, base, name, value):
         return False  # measured on the unbatched variant
 
+
+    def shell(self):
+        return super().shell() | {"note": "Where the next step does not depend on a reply, send several commands in one call with `agent-browser batch`."}
 
 if __name__ == "__main__":
     # agent-browser keeps its own background process, so the harness does not hold one for it.

@@ -118,5 +118,9 @@ class Browse:
         return False
 
 
+    def shell(self):
+        """How a model reaches the session `start` made; model_run.py turns this into a command on its PATH."""
+        return {"name": "browse", "argv": [self.node, str(CLI)], "tail": ["--local"], "env": self.env, "bare_env": True, "cwd": str(self.work)}
+
 if __name__ == "__main__":
     common.main(Browse, daemon=False)

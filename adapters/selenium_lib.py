@@ -170,6 +170,15 @@ class Selenium:
         return True
 
 
+    def shell(self):
+        """A library has no session to reach: the model writes scripts and runs them with this Python."""
+        if self.variant != "chrome":
+            raise ValueError("the model-driven run covers the chrome variant only")
+        version = subprocess.check_output([common.chrome(), "--version"], text=True).split()[-1]
+        return {"name": "python", "argv": [str(TOOL / "venv/bin/python")], "session": False, "library": "the Selenium library for Python",
+                "env": {"SE_CACHE_PATH": str(TOOL / "manager"), "SE_AVOID_STATS": "true", "SE_DRIVER_VERSION": version},  # the pinned driver, as in start()
+                "note": f"Chrome is at {common.chrome()}. Start it headless."}
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["__serve__"] and Path(sys.prefix) != TOOL / "venv":
         python = TOOL / "venv/bin/python"

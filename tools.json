@@ -18,6 +18,7 @@
  {"id": "playwriter", "label": "Playwriter", "version": "0.16.0", "group": "agent tool on Chrome", "adapter": "playwriter.py", "variant": "extension"},
  {"id": "playwright-lib-chrome", "label": "Playwright library", "version": "1.66.0", "group": "library on Chrome", "adapter": "playwright_lib.py", "variant": "chrome"},
  {"id": "selenium-lib-chrome", "label": "Selenium library", "version": "4.55.0", "group": "library on Chrome", "adapter": "selenium_lib.py", "variant": "chrome"},
+ {"id": "e2e-locators", "label": "e2e, exact locators, no model", "version": "0.26.1", "group": "library on Chrome", "adapter": "e2e.py", "variant": "locators", "memory_note": "no page open"},
  {"id": "agent-browser-firefox", "label": "Firefox, through agent-browser", "version": "162.0.1", "group": "other engine", "adapter": "agent_browser.py", "variant": "firefox", "env": {"BENCH_FIREFOX_BIN": "tools/firefox/firefox/firefox"}},
  {"id": "playwright-lib-firefox", "label": "Firefox, through the Playwright library", "version": "162.0", "group": "other engine", "adapter": "playwright_lib.py", "variant": "firefox"},
  {"id": "agent-browser-obscura", "label": "Obscura, through agent-browser", "version": "0.2.9", "group": "other engine", "adapter": "agent_browser.py", "variant": "obscura", "env": {"BENCH_OBSCURA_BIN": "tools/obscura/obscura", "OBSCURA_ALLOW_PRIVATE_NETWORK": "1"}},

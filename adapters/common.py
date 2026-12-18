@@ -40,6 +40,11 @@ class Recorder:
         return call
 
 
+def changed(env):
+    """The variables an adapter sets or changes. `shell()` returns these, never the whole environment, which can hold keys."""
+    return {name: value for name, value in env.items() if os.environ.get(name) != value}
+
+
 def near(text, label, pattern, window=400):
     """The first match of pattern within `window` characters after label, or None."""
     at = text.find(label)
@@ -195,13 +200,13 @@ class Remote:
 
 
 def main(make_driver, daemon=True):
-    """Every adapter's command line: start | flow | stop | sizes | leak, then the variant.
+    """Every adapter's command line: start | flow | stop | sizes | leak | shell, then the variant.
 
     With daemon=True, `start` leaves a process running that holds the driver, as an agent's session would, and the
     other verbs talk to it. A tool that keeps its own background process between commands passes daemon=False.
     """
     ap = argparse.ArgumentParser()
-    ap.add_argument("verb", choices=["start", "flow", "stop", "sizes", "leak", "__serve__"])
+    ap.add_argument("verb", choices=["start", "flow", "stop", "sizes", "leak", "shell", "__serve__"])
     ap.add_argument("variant", nargs="?", default="")
     ap.add_argument("--base", default="http://127.0.0.1:8931")
     ap.add_argument("--out", default="out")
@@ -211,6 +216,8 @@ def main(make_driver, daemon=True):
     out.mkdir(parents=True, exist_ok=True)
     tool = Path(sys.argv[0]).stem
     path = sock_path(tool, args.variant)
+    if args.verb == "shell":  # for model_run.py: how a model reaches this tool's session
+        return print(json.dumps(make_driver(args.variant).shell()))
     if args.verb == "__serve__":
         work = out / "work"
         work.mkdir(exist_ok=True)

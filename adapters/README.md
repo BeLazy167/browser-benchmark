@@ -36,6 +36,20 @@ Rules:
 - `common.main(make_driver)` keeps the driver alive in a background process between `start` and `stop`. A tool
   that already keeps its own background process between commands passes `daemon=False`.
 
+## Model-driven runs
+
+`model_run.py` lets a model do the tasks with the tool. It needs one more method, `shell()`, which says how a model
+reaches the session that `start()` made:
+
+| Kind of tool | `shell()` returns |
+| --- | --- |
+| Command line | `{"name": "<command>", "argv": [...], "env": {...}, "cwd": "<folder>"}`. `argv` is the command with the flags that select the running session. `env` and `cwd` are optional, and so are `tail` (arguments added after the model's own) and `note` (one sentence of setup the model is told). |
+| MCP server | `{"mcp": [<server command>, ...]}` |
+| Library | `{"name": "python", "argv": [<interpreter with the library>], "session": false, "library": "<its name>", "note": "..."}` |
+
+`model_run.py` puts a command with that name on the model's PATH. The model is told the command's name and that
+`--help` shows its commands, and nothing about how the tool works.
+
 ## Check an adapter
 
 ```sh

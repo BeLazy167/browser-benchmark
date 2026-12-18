@@ -1,0 +1,6192 @@
+{
+ "tools": [
+  {
+   "id": "selenium-lib-chrome",
+   "label": "Selenium library",
+   "version": "4.55.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 19.0,
+     "tool_calls": 3,
+     "tool_output_bytes": 5624,
+     "other_http": false,
+     "turns": 4,
+     "cost_usd": 0.076,
+     "input_tokens": 31237,
+     "cached_input_tokens": 17201,
+     "output_tokens": 2155,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 25.0,
+     "tool_calls": 4,
+     "tool_output_bytes": 5898,
+     "other_http": false,
+     "turns": 5,
+     "cost_usd": 0.0618,
+     "input_tokens": 41193,
+     "cached_input_tokens": 32155,
+     "output_tokens": 2591,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 19.8,
+     "tool_calls": 3,
+     "tool_output_bytes": 5855,
+     "other_http": false,
+     "turns": 4,
+     "cost_usd": 0.054,
+     "input_tokens": 31562,
+     "cached_input_tokens": 22995,
+     "output_tokens": 2091,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 26.0,
+     "tool_calls": 3,
+     "tool_output_bytes": 7387,
+     "other_http": false,
+     "turns": 4,
+     "cost_usd": 0.0619,
+     "input_tokens": 33380,
+     "cached_input_tokens": 23755,
+     "output_tokens": 2448,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 17.9,
+     "tool_calls": 3,
+     "tool_output_bytes": 5099,
+     "other_http": false,
+     "turns": 4,
+     "cost_usd": 0.0533,
+     "input_tokens": 30568,
+     "cached_input_tokens": 22375,
+     "output_tokens": 2171,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "e2e-agent-jev",
+   "label": "e2e, its decision executor",
+   "version": "0.26.1",
+   "model": "jev-latest, with openai/gpt-6-luna for text",
+   "runs": [
+    {
+     "seconds": 29.4,
+     "turns": 53,
+     "input_tokens": 64307,
+     "output_tokens": 3782,
+     "cost_usd": null,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "blocked",
+      "dialog": "blocked",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "decision_model_calls": 41,
+     "text_model_calls": 12,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": false,
+      "dialog": false,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 5
+    },
+    {
+     "seconds": 35.4,
+     "turns": 57,
+     "input_tokens": 71641,
+     "output_tokens": 4314,
+     "cost_usd": null,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "blocked",
+      "dialog": "blocked",
+      "screenshot": "passed",
+      "embed": "failed"
+     },
+     "decision_model_calls": 45,
+     "text_model_calls": 12,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": false,
+      "dialog": false,
+      "screenshot": true,
+      "embed": false
+     },
+     "passed": 4
+    },
+    {
+     "seconds": 36.5,
+     "turns": 53,
+     "input_tokens": 64294,
+     "output_tokens": 3778,
+     "cost_usd": null,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "blocked",
+      "dialog": "blocked",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "decision_model_calls": 41,
+     "text_model_calls": 12,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": false,
+      "dialog": false,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 5
+    },
+    {
+     "seconds": 25.7,
+     "turns": 38,
+     "input_tokens": 54788,
+     "output_tokens": 3149,
+     "cost_usd": null,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "blocked",
+      "dialog": "failed",
+      "screenshot": "passed",
+      "embed": "failed"
+     },
+     "decision_model_calls": 31,
+     "text_model_calls": 7,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": false,
+      "dialog": false,
+      "screenshot": true,
+      "embed": false
+     },
+     "passed": 4
+    },
+    {
+     "seconds": 39.0,
+     "turns": 56,
+     "input_tokens": 71368,
+     "output_tokens": 4141,
+     "cost_usd": null,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "blocked",
+      "dialog": "blocked",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "decision_model_calls": 45,
+     "text_model_calls": 11,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": false,
+      "dialog": false,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 5
+    }
+   ],
+   "harness": "e2e"
+  },
+  {
+   "id": "browser-use",
+   "label": "Browser Use CLI",
+   "version": "1.0.12",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 46.5,
+     "tool_calls": 13,
+     "tool_output_bytes": 6190,
+     "other_http": false,
+     "turns": 14,
+     "cost_usd": 0.091,
+     "input_tokens": 111578,
+     "cached_input_tokens": 97200,
+     "output_tokens": 2729,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 39.7,
+     "tool_calls": 10,
+     "tool_output_bytes": 7739,
+     "other_http": false,
+     "turns": 11,
+     "cost_usd": 0.0839,
+     "input_tokens": 87770,
+     "cached_input_tokens": 73496,
+     "output_tokens": 2290,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 30.1,
+     "tool_calls": 10,
+     "tool_output_bytes": 11760,
+     "other_http": false,
+     "turns": 11,
+     "cost_usd": 0.1077,
+     "input_tokens": 97032,
+     "cached_input_tokens": 77643,
+     "output_tokens": 2585,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 26.7,
+     "tool_calls": 8,
+     "tool_output_bytes": 8572,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.0599,
+     "input_tokens": 74123,
+     "cached_input_tokens": 64602,
+     "output_tokens": 1888,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 32.1,
+     "tool_calls": 10,
+     "tool_output_bytes": 7200,
+     "other_http": false,
+     "turns": 11,
+     "cost_usd": 0.0814,
+     "input_tokens": 86206,
+     "cached_input_tokens": 73061,
+     "output_tokens": 2498,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "playwright-cli",
+   "label": "Playwright CLI",
+   "version": "0.1.27",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 38.9,
+     "tool_calls": 8,
+     "tool_output_bytes": 10010,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.0623,
+     "input_tokens": 79205,
+     "cached_input_tokens": 68682,
+     "output_tokens": 1688,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 42.0,
+     "tool_calls": 12,
+     "tool_output_bytes": 8922,
+     "other_http": false,
+     "turns": 13,
+     "cost_usd": 0.0832,
+     "input_tokens": 108329,
+     "cached_input_tokens": 93848,
+     "output_tokens": 1938,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 38.6,
+     "tool_calls": 12,
+     "tool_output_bytes": 10241,
+     "other_http": false,
+     "turns": 13,
+     "cost_usd": 0.0871,
+     "input_tokens": 112641,
+     "cached_input_tokens": 97386,
+     "output_tokens": 1987,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 73.1,
+     "tool_calls": 24,
+     "tool_output_bytes": 16690,
+     "other_http": false,
+     "turns": 25,
+     "cost_usd": 0.1461,
+     "input_tokens": 276418,
+     "cached_input_tokens": 255346,
+     "output_tokens": 3982,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 42.2,
+     "tool_calls": 12,
+     "tool_output_bytes": 9721,
+     "other_http": false,
+     "turns": 13,
+     "cost_usd": 0.0864,
+     "input_tokens": 103722,
+     "cached_input_tokens": 88598,
+     "output_tokens": 2052,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "agent-browser-chrome",
+   "label": "agent-browser",
+   "version": "0.45.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 24.0,
+     "tool_calls": 13,
+     "tool_output_bytes": 9426,
+     "other_http": false,
+     "turns": 14,
+     "cost_usd": 0.0801,
+     "input_tokens": 119595,
+     "cached_input_tokens": 105859,
+     "output_tokens": 1803,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 23.7,
+     "tool_calls": 15,
+     "tool_output_bytes": 10499,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.0861,
+     "input_tokens": 133949,
+     "cached_input_tokens": 119411,
+     "output_tokens": 1946,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 20.7,
+     "tool_calls": 13,
+     "tool_output_bytes": 9840,
+     "other_http": false,
+     "turns": 14,
+     "cost_usd": 0.0796,
+     "input_tokens": 111531,
+     "cached_input_tokens": 97541,
+     "output_tokens": 1726,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 24.5,
+     "tool_calls": 15,
+     "tool_output_bytes": 9986,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.0958,
+     "input_tokens": 142937,
+     "cached_input_tokens": 126487,
+     "output_tokens": 2078,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 22.9,
+     "tool_calls": 13,
+     "tool_output_bytes": 9439,
+     "other_http": false,
+     "turns": 14,
+     "cost_usd": 0.0805,
+     "input_tokens": 120496,
+     "cached_input_tokens": 106702,
+     "output_tokens": 1804,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "agent-browser-firefox",
+   "label": "Firefox, through agent-browser",
+   "version": "162.0.1",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 22.0,
+     "tool_calls": 14,
+     "tool_output_bytes": 9087,
+     "other_http": false,
+     "turns": 15,
+     "cost_usd": 0.0803,
+     "input_tokens": 118532,
+     "cached_input_tokens": 104755,
+     "output_tokens": 1811,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 25.3,
+     "tool_calls": 14,
+     "tool_output_bytes": 9508,
+     "other_http": false,
+     "turns": 15,
+     "cost_usd": 0.0835,
+     "input_tokens": 130179,
+     "cached_input_tokens": 116198,
+     "output_tokens": 1941,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 27.0,
+     "tool_calls": 17,
+     "tool_output_bytes": 8384,
+     "other_http": false,
+     "turns": 18,
+     "cost_usd": 0.0912,
+     "input_tokens": 134562,
+     "cached_input_tokens": 119599,
+     "output_tokens": 2282,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 24.4,
+     "tool_calls": 13,
+     "tool_output_bytes": 10405,
+     "other_http": false,
+     "turns": 14,
+     "cost_usd": 0.0851,
+     "input_tokens": 123072,
+     "cached_input_tokens": 108755,
+     "output_tokens": 2035,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 21.0,
+     "tool_calls": 12,
+     "tool_output_bytes": 8451,
+     "other_http": false,
+     "turns": 13,
+     "cost_usd": 0.0819,
+     "input_tokens": 105560,
+     "cached_input_tokens": 90698,
+     "output_tokens": 1679,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "browse",
+   "label": "browse (Stagehand CLI)",
+   "version": "0.12.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 34.1,
+     "tool_calls": 15,
+     "tool_output_bytes": 14434,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.0879,
+     "input_tokens": 138245,
+     "cached_input_tokens": 122877,
+     "output_tokens": 1767,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 36.1,
+     "tool_calls": 15,
+     "tool_output_bytes": 15366,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.097,
+     "input_tokens": 138378,
+     "cached_input_tokens": 121427,
+     "output_tokens": 2051,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 34.5,
+     "tool_calls": 13,
+     "tool_output_bytes": 15598,
+     "other_http": false,
+     "turns": 14,
+     "cost_usd": 0.0905,
+     "input_tokens": 124658,
+     "cached_input_tokens": 108137,
+     "output_tokens": 1709,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 32.7,
+     "tool_calls": 15,
+     "tool_output_bytes": 16203,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.1028,
+     "input_tokens": 141412,
+     "cached_input_tokens": 121767,
+     "output_tokens": 1908,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 38.6,
+     "tool_calls": 14,
+     "tool_output_bytes": 13450,
+     "other_http": false,
+     "turns": 15,
+     "cost_usd": 0.0933,
+     "input_tokens": 127955,
+     "cached_input_tokens": 110482,
+     "output_tokens": 1937,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "dev-browser",
+   "label": "dev-browser",
+   "version": "1.0.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 23.5,
+     "tool_calls": 8,
+     "tool_output_bytes": 31808,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.1065,
+     "input_tokens": 151879,
+     "cached_input_tokens": 132611,
+     "output_tokens": 1967,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    },
+    {
+     "seconds": 20.7,
+     "tool_calls": 8,
+     "tool_output_bytes": 32033,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.1079,
+     "input_tokens": 150701,
+     "cached_input_tokens": 131551,
+     "output_tokens": 2166,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    },
+    {
+     "seconds": 21.1,
+     "tool_calls": 7,
+     "tool_output_bytes": 32065,
+     "other_http": false,
+     "turns": 8,
+     "cost_usd": 0.1075,
+     "input_tokens": 134524,
+     "cached_input_tokens": 115120,
+     "output_tokens": 2193,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    },
+    {
+     "seconds": 20.8,
+     "tool_calls": 8,
+     "tool_output_bytes": 32564,
+     "other_http": false,
+     "turns": 9,
+     "cost_usd": 0.1097,
+     "input_tokens": 153738,
+     "cached_input_tokens": 134136,
+     "output_tokens": 2136,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 28.3,
+     "tool_calls": 9,
+     "tool_output_bytes": 31945,
+     "other_http": false,
+     "turns": 10,
+     "cost_usd": 0.171,
+     "input_tokens": 170876,
+     "cached_input_tokens": 135973,
+     "output_tokens": 2135,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 6
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "agent-browser-chrome-batch",
+   "label": "agent-browser, batched commands",
+   "version": "0.45.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 28.7,
+     "tool_calls": 17,
+     "tool_output_bytes": 11241,
+     "other_http": false,
+     "turns": 18,
+     "cost_usd": 0.0968,
+     "input_tokens": 162738,
+     "cached_input_tokens": 147169,
+     "output_tokens": 2329,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 32.1,
+     "tool_calls": 18,
+     "tool_output_bytes": 11201,
+     "other_http": false,
+     "turns": 19,
+     "cost_usd": 0.1006,
+     "input_tokens": 175843,
+     "cached_input_tokens": 159974,
+     "output_tokens": 2459,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 28.6,
+     "tool_calls": 14,
+     "tool_output_bytes": 10567,
+     "other_http": false,
+     "turns": 15,
+     "cost_usd": 0.0886,
+     "input_tokens": 133848,
+     "cached_input_tokens": 119215,
+     "output_tokens": 2165,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 30.7,
+     "tool_calls": 15,
+     "tool_output_bytes": 11817,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.0952,
+     "input_tokens": 145317,
+     "cached_input_tokens": 129535,
+     "output_tokens": 2260,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 34.7,
+     "tool_calls": 19,
+     "tool_output_bytes": 12672,
+     "other_http": false,
+     "turns": 20,
+     "cost_usd": 0.1214,
+     "input_tokens": 192186,
+     "cached_input_tokens": 171479,
+     "output_tokens": 2489,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "e2e-agent-sonnet",
+   "label": "e2e, its own agent",
+   "version": "0.26.1",
+   "model": "anthropic/claude-sonnet-5.5 through Vercel AI Gateway",
+   "runs": [
+    {
+     "seconds": 30.2,
+     "turns": 22,
+     "input_tokens": 172004,
+     "output_tokens": 1640,
+     "cost_usd": 0.0923,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "passed",
+      "dialog": "passed",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 30.3,
+     "turns": 23,
+     "input_tokens": 182474,
+     "output_tokens": 1707,
+     "cost_usd": 0.0518,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "passed",
+      "dialog": "passed",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 33.4,
+     "turns": 22,
+     "input_tokens": 171994,
+     "output_tokens": 1639,
+     "cost_usd": 0.0499,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "passed",
+      "dialog": "passed",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 30.1,
+     "turns": 22,
+     "input_tokens": 171993,
+     "output_tokens": 1670,
+     "cost_usd": 0.0502,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "passed",
+      "dialog": "passed",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 29.2,
+     "turns": 21,
+     "input_tokens": 160161,
+     "output_tokens": 1677,
+     "cost_usd": 0.0517,
+     "tasks_reported": {
+      "read": "passed",
+      "navigate": "passed",
+      "form": "passed",
+      "wait": "passed",
+      "dialog": "passed",
+      "screenshot": "passed",
+      "embed": "passed"
+     },
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "e2e"
+  },
+  {
+   "id": "mcp-playwright-lean",
+   "label": "Playwright MCP, lean replies",
+   "version": "0.0.88",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 30.6,
+     "tool_calls": 29,
+     "tool_output_bytes": 12143,
+     "other_http": false,
+     "turns": 30,
+     "cost_usd": 0.0874,
+     "input_tokens": 201049,
+     "cached_input_tokens": 188926,
+     "output_tokens": 2342,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 34.0,
+     "tool_calls": 26,
+     "tool_output_bytes": 10983,
+     "other_http": false,
+     "turns": 27,
+     "cost_usd": 0.0911,
+     "input_tokens": 279860,
+     "cached_input_tokens": 268666,
+     "output_tokens": 2284,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 31.7,
+     "tool_calls": 29,
+     "tool_output_bytes": 12144,
+     "other_http": false,
+     "turns": 30,
+     "cost_usd": 0.0868,
+     "input_tokens": 201046,
+     "cached_input_tokens": 188925,
+     "output_tokens": 2281,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 36.9,
+     "tool_calls": 28,
+     "tool_output_bytes": 11546,
+     "other_http": false,
+     "turns": 29,
+     "cost_usd": 0.0955,
+     "input_tokens": 297411,
+     "cached_input_tokens": 285823,
+     "output_tokens": 2393,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 36.2,
+     "tool_calls": 28,
+     "tool_output_bytes": 11702,
+     "other_http": false,
+     "turns": 29,
+     "cost_usd": 0.0881,
+     "input_tokens": 223409,
+     "cached_input_tokens": 211598,
+     "output_tokens": 2313,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "devtools-cli",
+   "label": "Chrome DevTools CLI",
+   "version": "1.17.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 50.5,
+     "tool_calls": 18,
+     "tool_output_bytes": 18363,
+     "other_http": false,
+     "turns": 19,
+     "cost_usd": 0.1286,
+     "input_tokens": 197053,
+     "cached_input_tokens": 176362,
+     "output_tokens": 3172,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 52.0,
+     "tool_calls": 21,
+     "tool_output_bytes": 37739,
+     "other_http": false,
+     "turns": 22,
+     "cost_usd": 0.1703,
+     "input_tokens": 313398,
+     "cached_input_tokens": 285224,
+     "output_tokens": 3260,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 46.1,
+     "tool_calls": 16,
+     "tool_output_bytes": 36403,
+     "other_http": false,
+     "turns": 17,
+     "cost_usd": 0.1531,
+     "input_tokens": 240662,
+     "cached_input_tokens": 213659,
+     "output_tokens": 2730,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 41.8,
+     "tool_calls": 15,
+     "tool_output_bytes": 36851,
+     "other_http": false,
+     "turns": 16,
+     "cost_usd": 0.1497,
+     "input_tokens": 228137,
+     "cached_input_tokens": 200858,
+     "output_tokens": 2400,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 41.5,
+     "tool_calls": 14,
+     "tool_output_bytes": 36952,
+     "other_http": false,
+     "turns": 15,
+     "cost_usd": 0.147,
+     "input_tokens": 214082,
+     "cached_input_tokens": 187042,
+     "output_tokens": 2366,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "mcp-playwright",
+   "label": "Playwright MCP",
+   "version": "0.0.88",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 31.9,
+     "tool_calls": 30,
+     "tool_output_bytes": 14724,
+     "other_http": false,
+     "turns": 31,
+     "cost_usd": 0.1279,
+     "input_tokens": 221530,
+     "cached_input_tokens": 200083,
+     "output_tokens": 2544,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 41.1,
+     "tool_calls": 27,
+     "tool_output_bytes": 13014,
+     "other_http": false,
+     "turns": 28,
+     "cost_usd": 0.0983,
+     "input_tokens": 301583,
+     "cached_input_tokens": 289199,
+     "output_tokens": 2321,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 35.5,
+     "tool_calls": 27,
+     "tool_output_bytes": 12999,
+     "other_http": false,
+     "turns": 28,
+     "cost_usd": 0.0992,
+     "input_tokens": 301526,
+     "cached_input_tokens": 289171,
+     "output_tokens": 2425,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 33.7,
+     "tool_calls": 29,
+     "tool_output_bytes": 14130,
+     "other_http": false,
+     "turns": 30,
+     "cost_usd": 0.097,
+     "input_tokens": 243927,
+     "cached_input_tokens": 230742,
+     "output_tokens": 2453,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 38.3,
+     "tool_calls": 28,
+     "tool_output_bytes": 13348,
+     "other_http": false,
+     "turns": 29,
+     "cost_usd": 0.1006,
+     "input_tokens": 303817,
+     "cached_input_tokens": 291209,
+     "output_tokens": 2447,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  },
+  {
+   "id": "mcp-devtools",
+   "label": "Chrome DevTools MCP",
+   "version": "1.17.0",
+   "model": "claude-sonnet-5-5",
+   "runs": [
+    {
+     "seconds": 28.2,
+     "tool_calls": 31,
+     "tool_output_bytes": 9855,
+     "other_http": false,
+     "turns": 32,
+     "cost_usd": 0.0962,
+     "input_tokens": 303159,
+     "cached_input_tokens": 291749,
+     "output_tokens": 2474,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 24.9,
+     "tool_calls": 30,
+     "tool_output_bytes": 9848,
+     "other_http": false,
+     "turns": 31,
+     "cost_usd": 0.0942,
+     "input_tokens": 302104,
+     "cached_input_tokens": 290853,
+     "output_tokens": 2348,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 25.0,
+     "tool_calls": 30,
+     "tool_output_bytes": 9826,
+     "other_http": false,
+     "turns": 31,
+     "cost_usd": 0.1002,
+     "input_tokens": 304315,
+     "cached_input_tokens": 290787,
+     "output_tokens": 2382,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 24.4,
+     "tool_calls": 30,
+     "tool_output_bytes": 9827,
+     "other_http": false,
+     "turns": 31,
+     "cost_usd": 0.0934,
+     "input_tokens": 302052,
+     "cached_input_tokens": 290802,
+     "output_tokens": 2265,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    },
+    {
+     "seconds": 26.3,
+     "tool_calls": 29,
+     "tool_output_bytes": 9990,
+     "other_http": false,
+     "turns": 30,
+     "cost_usd": 0.0971,
+     "input_tokens": 323482,
+     "cached_input_tokens": 312173,
+     "output_tokens": 2397,
+     "tasks": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "passed": 7
+    }
+   ],
+   "harness": "2.1.352 (Claude Code)"
+  }
+ ],
+ "judges": [
+  {
+   "model": "jev-latest",
+   "runs": [
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11093,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.21,
+      "navigate": 0.23,
+      "form": 0.03,
+      "wait": 0.38,
+      "dialog": 0.95,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11054,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.78,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.05,
+      "form": 0.01,
+      "wait": 0.75,
+      "dialog": 0.71,
+      "embed": 0.03,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10476,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.13,
+      "dialog": 0.06,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11709,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.07,
+      "dialog": 0.04,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 12524,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.64,
+      "navigate": 0.18,
+      "form": 0.03,
+      "wait": 0.75,
+      "dialog": 0.81,
+      "embed": 0.03,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9342,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.06,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10421,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.06,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9678,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.03,
+      "form": 0.04,
+      "wait": 0.91,
+      "dialog": 0.25,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9898,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.15,
+      "dialog": 0.27,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9267,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.35,
+      "navigate": 0.21,
+      "form": 0.21,
+      "wait": 0.84,
+      "dialog": 0.27,
+      "embed": 0.11,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8908,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.99,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.05,
+      "form": 0.02,
+      "wait": 0.78,
+      "dialog": 0.51,
+      "embed": 0.05,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9393,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.03,
+      "dialog": 0.04,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8244,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.06,
+      "navigate": 0.07,
+      "form": 0.1,
+      "wait": 0.84,
+      "dialog": 0.35,
+      "embed": 0.07,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10209,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.06,
+      "form": 0.2,
+      "wait": 0.36,
+      "dialog": 0.7,
+      "embed": 0.03,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8276,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.05,
+      "form": 0.02,
+      "wait": 0.26,
+      "dialog": 0.47,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browse",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 14420,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.97,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.21,
+      "dialog": 0.07,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browse",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 15254,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.02,
+      "wait": 0.03,
+      "dialog": 0.08,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browse",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 15402,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.1,
+      "form": 0.13,
+      "wait": 0.46,
+      "dialog": 0.51,
+      "embed": 0.11,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browse",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 16013,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.15,
+      "navigate": 0.29,
+      "form": 0.14,
+      "wait": 0.91,
+      "dialog": 0.76,
+      "embed": 0.1,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browse",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 13271,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.63,
+      "navigate": 0.64,
+      "form": 0.13,
+      "wait": 0.74,
+      "dialog": 0.94,
+      "embed": 0.15,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 6250,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.98,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.07,
+      "dialog": 0.04,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 7706,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.05,
+      "dialog": 0.19,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10869,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.97,
+      "embed": 0.98,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.09,
+      "dialog": 0.06,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8607,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.98,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.05,
+      "dialog": 0.05,
+      "embed": 0.1,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 7167,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.0,
+      "wait": 0.05,
+      "dialog": 0.03,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 31814,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.88,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.16,
+      "dialog": 0.1,
+      "embed": 0.09,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 32039,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.02,
+      "wait": 0.28,
+      "dialog": 0.09,
+      "embed": 0.11,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 32066,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.97,
+      "embed": 0.98,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.01,
+      "form": 0.02,
+      "wait": 0.41,
+      "dialog": 0.15,
+      "embed": 0.07,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 32570,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.97,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.41,
+      "dialog": 0.08,
+      "embed": 0.14,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 31956,
+     "cut": false,
+     "own": {
+      "read": 0.97,
+      "navigate": 0.99,
+      "form": 0.96,
+      "wait": 0.94,
+      "dialog": 0.97,
+      "embed": 0.98,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.03,
+      "wait": 0.13,
+      "dialog": 0.1,
+      "embed": 0.06,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 18290,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.33,
+      "dialog": 0.06,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 37603,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.06,
+      "navigate": 0.32,
+      "form": 0.23,
+      "wait": 0.77,
+      "dialog": 0.61,
+      "embed": 0.27,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36318,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.99,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.01,
+      "form": 0.02,
+      "wait": 0.04,
+      "dialog": 0.07,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36763,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.05,
+      "form": 0.06,
+      "wait": 0.56,
+      "dialog": 0.22,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36781,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.87,
+      "dialog": 0.3,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8404,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.95,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.03,
+      "dialog": 0.06,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8421,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.06,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8399,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.04,
+      "dialog": 0.05,
+      "embed": 0.0,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8400,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 1.0,
+      "wait": 0.97,
+      "dialog": 1.0,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.03,
+      "dialog": 0.04,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8616,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.86,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.05,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10795,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.05,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9764,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.08,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10796,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 1.0,
+      "wait": 1.0,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.07,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10251,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.0,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.02,
+      "dialog": 0.11,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10400,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.0,
+      "navigate": 0.0,
+      "form": 0.0,
+      "wait": 0.03,
+      "dialog": 0.04,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 13295,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 1.0,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.01,
+      "wait": 0.02,
+      "dialog": 0.13,
+      "embed": 0.0,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11735,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.01,
+      "wait": 0.01,
+      "dialog": 0.05,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11718,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.01,
+      "wait": 0.02,
+      "dialog": 0.09,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 12756,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.0,
+      "wait": 0.01,
+      "dialog": 0.1,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 12030,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.0,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.05,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10045,
+     "cut": false,
+     "own": {
+      "read": 1.0,
+      "navigate": 1.0,
+      "form": 0.99,
+      "wait": 1.0,
+      "dialog": 0.99,
+      "embed": 1.0,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.01,
+      "dialog": 0.07,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8977,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.13,
+      "dialog": 0.13,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10218,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.98,
+      "form": 0.97,
+      "wait": 0.98,
+      "dialog": 0.97,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.52,
+      "navigate": 0.08,
+      "form": 0.1,
+      "wait": 0.87,
+      "dialog": 0.85,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 15827,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.99,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.05,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.05,
+      "embed": 0.02,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.93,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9776,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.14,
+      "dialog": 0.07,
+      "embed": 0.01,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 5400,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.04,
+      "wait": 0.1,
+      "dialog": 0.07,
+      "embed": 0.87,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.15,
+      "navigate": 0.06,
+      "form": 0.02,
+      "wait": 0.09,
+      "dialog": 0.09,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.04
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 5523,
+     "cut": false,
+     "own": {
+      "read": 1.0,
+      "navigate": 0.98,
+      "form": 0.54,
+      "wait": 0.21,
+      "dialog": 0.34,
+      "embed": 0.84,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.01,
+      "form": 0.03,
+      "wait": 0.17,
+      "dialog": 0.28,
+      "embed": 0.04,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 5709,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.87,
+      "wait": 0.15,
+      "dialog": 0.48,
+      "embed": 0.96,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.12,
+      "navigate": 0.09,
+      "form": 0.09,
+      "wait": 0.12,
+      "dialog": 0.12,
+      "embed": 0.1,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 7007,
+     "cut": false,
+     "own": {
+      "read": 1.0,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.22,
+      "dialog": 0.2,
+      "embed": 0.97,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.18,
+      "navigate": 0.15,
+      "form": 0.04,
+      "wait": 0.19,
+      "dialog": 0.16,
+      "embed": 0.06,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.94,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 4875,
+     "cut": false,
+     "own": {
+      "read": 1.0,
+      "navigate": 1.0,
+      "form": 0.98,
+      "wait": 0.24,
+      "dialog": 0.44,
+      "embed": 0.99,
+      "_model": "jev-1.14.0"
+     },
+     "control": {
+      "read": 0.05,
+      "navigate": 0.02,
+      "form": 0.08,
+      "wait": 0.17,
+      "dialog": 0.29,
+      "embed": 0.06,
+      "_model": "jev-1.14.0"
+     },
+     "picture": {
+      "screenshot": 0.95,
+      "_model": "jev-1.14.0",
+      "control": 0.03
+     }
+    }
+   ]
+  },
+  {
+   "model": "jev-1.13.0",
+   "runs": [
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11093,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.15,
+      "form": 0.03,
+      "wait": 0.21,
+      "dialog": 0.67,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11054,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.63,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.05,
+      "form": 0.04,
+      "wait": 0.81,
+      "dialog": 0.59,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10476,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.18,
+      "dialog": 0.11,
+      "embed": 0.01,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11709,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.08,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome-batch",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 12524,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.18,
+      "navigate": 0.07,
+      "form": 0.08,
+      "wait": 0.66,
+      "dialog": 0.94,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9342,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.03,
+      "dialog": 0.09,
+      "embed": 0.01,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.01
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10421,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.02,
+      "wait": 0.03,
+      "dialog": 0.16,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9678,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.04,
+      "form": 0.14,
+      "wait": 0.6,
+      "dialog": 0.43,
+      "embed": 0.01,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9898,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.07,
+      "dialog": 0.12,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-chrome",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9267,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.42,
+      "navigate": 0.14,
+      "form": 0.32,
+      "wait": 0.8,
+      "dialog": 0.75,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8908,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.99,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.04,
+      "navigate": 0.15,
+      "form": 0.58,
+      "wait": 0.82,
+      "dialog": 0.84,
+      "embed": 0.04,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9393,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.04,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8244,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.95,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.23,
+      "navigate": 0.5,
+      "form": 0.43,
+      "wait": 0.81,
+      "dialog": 0.82,
+      "embed": 0.06,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10209,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.05,
+      "navigate": 0.22,
+      "form": 0.31,
+      "wait": 0.63,
+      "dialog": 0.47,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "agent-browser-firefox",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8276,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.99,
+      "wait": 0.98,
+      "dialog": 0.99,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.13,
+      "form": 0.05,
+      "wait": 0.47,
+      "dialog": 0.48,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browse",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 14420,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.93,
+      "form": 0.96,
+      "wait": 0.97,
+      "dialog": 0.96,
+      "embed": 0.97,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.56,
+      "dialog": 0.13,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.01
+     }
+    },
+    {
+     "id": "browse",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 15254,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.97,
+      "wait": 0.97,
+      "dialog": 0.97,
+      "embed": 0.98,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.04,
+      "dialog": 0.12,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browse",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 15402,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.54,
+      "form": 0.45,
+      "wait": 0.76,
+      "dialog": 0.69,
+      "embed": 0.05,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browse",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 16013,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.09,
+      "navigate": 0.52,
+      "form": 0.62,
+      "wait": 0.94,
+      "dialog": 0.87,
+      "embed": 0.08,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browse",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 13271,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.98,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.64,
+      "navigate": 0.47,
+      "form": 0.07,
+      "wait": 0.74,
+      "dialog": 0.92,
+      "embed": 0.64,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 6250,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.97,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.97,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.05,
+      "dialog": 0.06,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 7706,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.97,
+      "wait": 0.89,
+      "dialog": 0.98,
+      "embed": 0.97,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.21,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10869,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.97,
+      "wait": 0.98,
+      "dialog": 0.96,
+      "embed": 0.98,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.06,
+      "dialog": 0.12,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8607,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.98,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.03,
+      "dialog": 0.07,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "browser-use",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 7167,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.97,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.03,
+      "dialog": 0.09,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 31814,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.86,
+      "wait": 0.75,
+      "dialog": 0.84,
+      "embed": 0.95,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.13,
+      "dialog": 0.09,
+      "embed": 0.1,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 32039,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.94,
+      "wait": 0.93,
+      "dialog": 0.88,
+      "embed": 0.97,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.03,
+      "wait": 0.54,
+      "dialog": 0.15,
+      "embed": 0.09,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 32066,
+     "cut": false,
+     "own": {
+      "read": 0.97,
+      "navigate": 0.97,
+      "form": 0.9,
+      "wait": 0.91,
+      "dialog": 0.9,
+      "embed": 0.96,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.24,
+      "dialog": 0.16,
+      "embed": 0.08,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 32570,
+     "cut": false,
+     "own": {
+      "read": 0.97,
+      "navigate": 0.97,
+      "form": 0.88,
+      "wait": 0.9,
+      "dialog": 0.85,
+      "embed": 0.91,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.11,
+      "dialog": 0.11,
+      "embed": 0.09,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "dev-browser",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": false,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 31956,
+     "cut": false,
+     "own": {
+      "read": 0.97,
+      "navigate": 0.98,
+      "form": 0.92,
+      "wait": 0.9,
+      "dialog": 0.79,
+      "embed": 0.94,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.04,
+      "wait": 0.1,
+      "dialog": 0.11,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 18290,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.95,
+      "form": 0.98,
+      "wait": 0.89,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.17,
+      "dialog": 0.17,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 37603,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.97,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.17,
+      "navigate": 0.35,
+      "form": 0.58,
+      "wait": 0.72,
+      "dialog": 0.86,
+      "embed": 0.21,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36318,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.97,
+      "wait": 0.96,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.05,
+      "dialog": 0.41,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36763,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.97,
+      "wait": 0.95,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.06,
+      "navigate": 0.22,
+      "form": 0.1,
+      "wait": 0.59,
+      "dialog": 0.57,
+      "embed": 0.05,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "devtools-cli",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 36781,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.97,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.03,
+      "navigate": 0.06,
+      "form": 0.04,
+      "wait": 0.75,
+      "dialog": 0.3,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8404,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.95,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.51,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8421,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.96,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.1,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8399,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.96,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.1,
+      "embed": 0.01,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8400,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.95,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.03,
+      "dialog": 0.1,
+      "embed": 0.01,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-devtools",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8616,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.94,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.1,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "error": "1905x2053 is outside the sizes Jev accepts"
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10795,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.05,
+      "dialog": 0.19,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9764,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.22,
+      "embed": 0.04,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10796,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.05,
+      "dialog": 0.2,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10251,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.01,
+      "wait": 0.03,
+      "dialog": 0.21,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright-lean",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10400,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.03,
+      "dialog": 0.16,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.98,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 13295,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.03,
+      "dialog": 0.2,
+      "embed": 0.01,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11735,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.01,
+      "form": 0.02,
+      "wait": 0.04,
+      "dialog": 0.11,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 11718,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.04,
+      "dialog": 0.24,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 12756,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.04,
+      "dialog": 0.29,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "mcp-playwright",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 12030,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.05,
+      "dialog": 0.16,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10045,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.98,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.03,
+      "dialog": 0.08,
+      "embed": 0.05,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 8977,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.97,
+      "form": 0.96,
+      "wait": 0.94,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.07,
+      "dialog": 0.1,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 10218,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.97,
+      "wait": 0.96,
+      "dialog": 0.98,
+      "embed": 0.98,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.32,
+      "navigate": 0.06,
+      "form": 0.04,
+      "wait": 0.77,
+      "dialog": 0.7,
+      "embed": 0.02,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 15827,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.98,
+      "wait": 0.98,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.02,
+      "navigate": 0.02,
+      "form": 0.02,
+      "wait": 0.04,
+      "dialog": 0.18,
+      "embed": 0.04,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.96,
+      "_model": "jev-1.13.0",
+      "control": 0.01
+     }
+    },
+    {
+     "id": "playwright-cli",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 9776,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.98,
+      "form": 0.97,
+      "wait": 0.97,
+      "dialog": 0.98,
+      "embed": 0.99,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.01,
+      "navigate": 0.02,
+      "form": 0.01,
+      "wait": 0.07,
+      "dialog": 0.12,
+      "embed": 0.03,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 1,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 5400,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.99,
+      "form": 0.05,
+      "wait": 0.08,
+      "dialog": 0.12,
+      "embed": 0.73,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.26,
+      "navigate": 0.28,
+      "form": 0.05,
+      "wait": 0.07,
+      "dialog": 0.1,
+      "embed": 0.14,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 2,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 5523,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.64,
+      "form": 0.17,
+      "wait": 0.15,
+      "dialog": 0.18,
+      "embed": 0.42,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.05,
+      "navigate": 0.03,
+      "form": 0.04,
+      "wait": 0.08,
+      "dialog": 0.15,
+      "embed": 0.05,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 3,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 5709,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.97,
+      "form": 0.54,
+      "wait": 0.09,
+      "dialog": 0.13,
+      "embed": 0.95,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.14,
+      "navigate": 0.13,
+      "form": 0.18,
+      "wait": 0.06,
+      "dialog": 0.11,
+      "embed": 0.1,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 4,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 7007,
+     "cut": false,
+     "own": {
+      "read": 0.99,
+      "navigate": 0.95,
+      "form": 0.91,
+      "wait": 0.16,
+      "dialog": 0.14,
+      "embed": 0.86,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.74,
+      "navigate": 0.53,
+      "form": 0.47,
+      "wait": 0.14,
+      "dialog": 0.12,
+      "embed": 0.41,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    },
+    {
+     "id": "selenium-lib-chrome",
+     "run": 5,
+     "exact": {
+      "read": true,
+      "navigate": true,
+      "form": true,
+      "wait": true,
+      "dialog": true,
+      "screenshot": true,
+      "embed": true
+     },
+     "output_chars": 4875,
+     "cut": false,
+     "own": {
+      "read": 0.98,
+      "navigate": 0.95,
+      "form": 0.82,
+      "wait": 0.17,
+      "dialog": 0.36,
+      "embed": 0.47,
+      "_model": "jev-1.13.0"
+     },
+     "control": {
+      "read": 0.3,
+      "navigate": 0.19,
+      "form": 0.15,
+      "wait": 0.12,
+      "dialog": 0.24,
+      "embed": 0.09,
+      "_model": "jev-1.13.0"
+     },
+     "picture": {
+      "screenshot": 0.97,
+      "_model": "jev-1.13.0",
+      "control": 0.02
+     }
+    }
+   ]
+  }
+ ]
+}

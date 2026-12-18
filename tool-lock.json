@@ -259,5 +259,45 @@
    "install": "SE_CACHE_PATH=\"$PWD/tools/selenium_lib/manager\" SE_AVOID_STATS=true tools/selenium_lib/venv/lib/python*/site-packages/selenium/webdriver/common/linux-x86_64/selenium-manager --browser chrome --browser-path \"$(PYTHONPATH=adapters python3 -Bc 'import common; print(common.chrome())')\" --driver-version 158.0.8127.91",
    "url": "https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.91/linux64/chromedriver-linux64.zip"
   }
+ },
+ "e2e": {
+  "name": "e2e",
+  "version": "0.26.1",
+  "install": "npm ci --prefix e2e",
+  "url": "https://github.com/e2e-inc/e2e",
+  "lockfile": "e2e/package-lock.json",
+  "dependencies": [
+   {
+    "name": "@ai-sdk/typesafe-ai",
+    "version": "3.0.56"
+   },
+   {
+    "name": "@e2e-dev/decision",
+    "version": "0.3.4"
+   },
+   {
+    "name": "@e2e-dev/web",
+    "version": "0.17.2"
+   },
+   {
+    "name": "ai",
+    "version": "7.1.15"
+   },
+   {
+    "name": "zod",
+    "version": "4.6.7"
+   }
+  ],
+  "models": {
+   "agent": "anthropic/claude-sonnet-5.5 through Vercel AI Gateway",
+   "decision": "jev-latest, which resolved to jev-1.14.0",
+   "text": "openai/gpt-6-luna through Vercel AI Gateway"
+  }
+ },
+ "claude-code": {
+  "name": "Claude Code",
+  "version": "2.1.352",
+  "role": "runs the model in model_run.py",
+  "model": "claude-sonnet-5-5"
  }
 }

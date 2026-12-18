@@ -8,3 +8,7 @@ __pycache__/
 /research-notes/
 /results-run1/
 *.log
+/out-model/
+/results-model/
+node_modules/
+/e2e/dev-results/
